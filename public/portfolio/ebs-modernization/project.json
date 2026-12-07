@@ -1,0 +1,18 @@
+{
+  "title": "EBS JDK 현대화",
+  "company": "한국교육방송공사(EBS)",
+  "subtitle": "JDK MODERNIZATION / AGENT WORKSPACE",
+  "description": "JDK 8에서 21로. 개발팀이 같은 절차로 전환하고, 같은 기준으로 검증하는 AI 작업 환경.",
+  "period": "2026.8.",
+  "role": "전환 환경 설계·개발 · 검증 자동화",
+  "color": "#ecece7",
+  "accent": "#f04d35",
+  "id": "ebs-modernization",
+  "cover": "/portfolio/ebs-modernization/index.html?cover=1",
+  "detail": "/portfolio/ebs-modernization/index.html",
+  "start": "2026-08",
+  "end": null,
+  "ongoing": true,
+  "contributor": "LEO",
+  "context": "career-project"
+}

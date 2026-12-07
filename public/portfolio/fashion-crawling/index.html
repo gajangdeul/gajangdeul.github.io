@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a111d">
+  <meta name="description" content="국내 패션쇼핑몰의 주기적 상품 수집과 신규 쇼핑몰 등록을 위한 크롤링 시스템. AWS 기반 분할 실행과 오류 피드백을 연결한 설계·개발·운영 사례.">
+  <title>국내 패션쇼핑몰 크롤링 — 수집을 운영 가능한 흐름으로 | 가장들</title>
+  <script>if(new URLSearchParams(location.search).has('cover'))document.documentElement.classList.add('cover');</script>
+  <link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="../company-identity.css"></head>
+<body>
+<header class="case-nav"><a class="brand" href="/">가장들 <span>/ WORKS</span></a><a class="nav-project" href="#overview">FASHION DATA INFRASTRUCTURE</a><a class="nav-inquiry" href="/?inquiry=1" data-inquiry-open>프로젝트 문의</a></header>
+<main>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-copy">
+        <p class="eyebrow project-identity"><strong class="company-name">팀쇼퍼블</strong><span class="project-category">국내 패션쇼핑몰 크롤링</span></p>
+        <h1 id="hero-title">쇼핑몰은 제각각.<br><em>데이터는 하나로.</em></h1>
+        <p class="hero-description">국내 패션쇼핑몰 크롤링.<br>주기적인 수집과 새로운 쇼핑몰의 연결을<br>하나의 운영 흐름으로.</p>
+        <div class="contribution-badges" aria-label="담당 업무"><span>아키텍처 설계</span><span>개발</span><span>운영</span></div>
+        <a class="hero-scroll" href="#overview">수집의 구조 살펴보기 <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" id="hero-art" role="img" aria-label="서로 다른 패션 상품의 정보가 수집 경로를 따라 모이는 모션 아트워크"></div>
+    </div>
+    <div class="hero-meta"><div><span>PROJECT</span><strong>국내 패션쇼핑몰 크롤링</strong></div><div><span>ROLE</span><strong>설계 · 개발 · 운영</strong></div><div><span>PERIOD</span><strong>2020.12.</strong></div><div><span>STACK</span><strong>Java · Spring Boot · AWS</strong></div></div>
+    <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">모션 멈춤</button>
+  </section>
+
+  <nav class="chapter-nav" aria-label="프로젝트 목차"><a href="#overview">프로젝트</a><a href="#pipeline">수집 구조</a><a href="#workspace">설정과 실행</a><a href="#recovery">오류와 재수행</a><a href="#decisions">설계 판단</a><a href="#evidence">작업 자료</a></nav>
+
+  <section class="overview section-pad" id="overview">
+    <div class="section-intro"><div><p class="eyebrow">FROM COLLECTION TO OPERATIONS</p><h2>한 번의 수집보다,<br><em>계속되는 갱신.</em></h2></div><p>쇼핑몰마다 다른 목록과 상품의 구조.<br>대량의 페이지를 주기적으로 수집하고,<br>새로운 사이트를 추가할 수 있는 구조가 필요했다.</p></div>
+    <div class="brief-grid"><article><span>THE CHALLENGE</span><h3>서로 다른 쇼핑몰.</h3><p>URL 패턴과 상품 목록, 상품 정보의 위치가 다른 사이트. 대상별 수집 기준과 실행 흐름을 분리.</p></article><article><span>THE SYSTEM</span><h3>나누어 실행하는 수집.</h3><p>스케줄, 페이지 단위 분할, 개별 작업 수행. AWS 위에서 대량 수집을 여러 작업의 흐름으로 구성.</p></article><article><span>THE CONTINUITY</span><h3>오류 이후까지.</h3><p>수행 결과와 실패 지점을 확인하고, 코드·설정을 수정한 뒤 필요한 페이지를 다시 실행.</p></article></div>
+    <div class="project-scope"><span>PROJECT SCOPE</span><p>다수 쇼핑몰의 대량·주기적 크롤링<br>신규 패션몰 등록 · 수집 구조 설계 · 개발 및 운영</p><span class="stack-label">JAVA / SPRING BOOT / AWS</span></div>
+  </section>
+
+  <section class="pipeline-section section-pad" id="pipeline" aria-labelledby="pipeline-title">
+    <div class="section-intro"><div><p class="eyebrow">ONE FLOW, SEPARATE RESPONSIBILITIES</p><h2 id="pipeline-title">모든 페이지를,<br><em>한 번에 맡기지 않게.</em></h2></div><p>실행의 시작과 작업의 크기,<br>개별 수집과 저장을 구분.<br>한 단계의 결과가 다음 단계의 입력으로.</p></div>
+    <div class="pipeline-toolbar"><span>COLLECTION ORCHESTRATION</span><div class="pipeline-tabs" role="tablist" aria-label="수집 구조의 단계"><button role="tab" id="pipeline-tab-schedule" aria-controls="pipeline-insight" aria-selected="true" data-pipeline="schedule">시작</button><button role="tab" id="pipeline-tab-split" aria-controls="pipeline-insight" aria-selected="false" data-pipeline="split" tabindex="-1">분할</button><button role="tab" id="pipeline-tab-run" aria-controls="pipeline-insight" aria-selected="false" data-pipeline="run" tabindex="-1">수행</button><button role="tab" id="pipeline-tab-connect" aria-controls="pipeline-insight" aria-selected="false" data-pipeline="connect" tabindex="-1">연결</button></div></div>
+    <div class="pipeline-map" aria-label="스케줄러에서 Lambda 분할 작업, 메시지 큐, 페이지 수집 작업, MySQL 저장과 클라이언트 연계로 이어지는 구조">
+      <article class="pipeline-node is-focused" data-node="schedule"><span class="node-icon" aria-hidden="true">◷</span><div><small>TRIGGER / LAMBDA</small><h3>스케줄로 시작</h3><p>쇼핑몰 설정을 읽고<br>주기적인 크롤링 실행.</p></div><i aria-hidden="true">01</i></article>
+      <article class="pipeline-node" data-node="split"><span class="node-icon" aria-hidden="true">▦</span><div><small>PARTITION / LAMBDA</small><h3>페이지 단위 분할</h3><p>원본 설계의 100페이지 단위로<br>수집 범위를 여러 작업에 배분.</p></div><i aria-hidden="true">02</i></article>
+      <article class="pipeline-node" data-node="run"><span class="node-icon" aria-hidden="true">≋</span><div><small>MESSAGE QUEUE / SQS</small><h3>작업을 전달</h3><p>분할된 크롤링 요청을<br>메시지 큐로 연결.</p></div><i aria-hidden="true">03</i></article>
+      <article class="pipeline-node" data-node="run"><span class="node-icon" aria-hidden="true">⌁</span><div><small>COLLECT / LAMBDA</small><h3>배치별 수집</h3><p>쇼핑몰·페이지 범위에 맞춰<br>상품 정보를 수집.</p></div><i aria-hidden="true">04</i></article>
+      <article class="pipeline-node" data-node="connect"><span class="node-icon" aria-hidden="true">▤</span><div><small>STORE / MYSQL</small><h3>정보와 결과 저장</h3><p>상품 정보와 수행 결과를<br>다음 확인의 기준으로.</p></div><i aria-hidden="true">05</i></article>
+      <article class="pipeline-node" data-node="connect"><span class="node-icon" aria-hidden="true">↗</span><div><small>CLIENT CONNECTION</small><h3>사용 지점과 연계</h3><p>수집된 정보를 클라이언트가<br>활용할 수 있는 접점으로.</p></div><i aria-hidden="true">06</i></article>
+    </div>
+    <div class="pipeline-insight" id="pipeline-insight" role="tabpanel" aria-labelledby="pipeline-tab-schedule" tabindex="0"><span id="pipeline-label">SCHEDULE</span><h3 id="pipeline-question">반복되는 시작을, 실행의 기준으로.</h3><p id="pipeline-explanation">쇼핑몰 설정 이후 크롤링을 시작하는 스케줄과 실행의 관계. 수집 대상의 설정과 실제 페이지 처리를 구분한 원본 구조.</p></div>
+    <p class="section-note">기존 공개 아키텍처의 연결 관계를 재구성. 분할 크기는 원본의 설계값이며 처리량·성능 지표가 아님.</p>
+  </section>
+
+  <section class="workspace-section section-pad" id="workspace">
+    <div class="section-intro"><div><p class="eyebrow">CONFIGURE THE DIFFERENCES</p><h2>새로운 쇼핑몰을,<br><em>반복 가능한 설정으로.</em></h2></div><p>페이지 주소의 패턴에서 상품 목록의 범위,<br>상품명·가격·카테고리의 위치까지.<br>사이트마다 다른 지점을 수집의 기준으로 정리.</p></div>
+    <div class="workspace">
+      <div class="workspace-header"><div class="workspace-mark" aria-hidden="true">✳</div><span>수집 설계 워크스페이스</span><small>CONFIGURATION → COLLECTION</small></div>
+      <div class="workspace-body"><aside class="workspace-sidebar"><span>COLLECTION<br><b>WORKSPACE</b></span><div role="tablist" aria-label="수집 설정의 단계" aria-orientation="vertical"><button role="tab" id="workspace-tab-target" aria-controls="workspace-panel" aria-selected="true" data-workspace="target">수집 대상</button><button role="tab" id="workspace-tab-list" aria-controls="workspace-panel" aria-selected="false" data-workspace="list" tabindex="-1">상품 목록</button><button role="tab" id="workspace-tab-fields" aria-controls="workspace-panel" aria-selected="false" data-workspace="fields" tabindex="-1">상품 정보</button></div><small>Java · Spring Boot<br>AWS 기반 실행</small></aside><div class="workspace-panel" id="workspace-panel" role="tabpanel" aria-labelledby="workspace-tab-target" tabindex="0"><div class="workspace-copy"><span id="workspace-kicker">TARGET DEFINITION</span><h3 id="workspace-title">어디서, 어디까지 수집할 것인가.</h3><p id="workspace-description">쇼핑몰과 목록 주소의 규칙을 확인하고, 페이지 이동의 범위를 수집 작업의 입력으로 정리.</p></div><div class="configuration-board" id="configuration-board"><div class="configuration-row"><span>대상 쇼핑몰</span><strong>사이트별 수집 기준</strong><i>설정</i></div><div class="configuration-row"><span>페이지 패턴</span><strong>목록 URL + 페이지 변수</strong><i>연결</i></div><div class="configuration-row"><span>수집 범위</span><strong>목록의 시작부터 마지막 페이지까지</strong><i>범위</i></div></div><div class="workspace-preview"><div class="catalog-preview" aria-hidden="true" id="catalog-preview"></div><div><span>WHAT CHANGES / WHAT STAYS</span><h4>달라지는 기준을,<br>같은 실행 흐름에.</h4><p>신규 패션몰의 구조를 확인해 설정을 추가하고, 공통 수집 흐름에 연결하는 접근.</p></div></div></div></div>
+      <div class="workspace-foot"><span>원본 작업의 설정·목록·상품 정보 확인 과정을 설명하기 위한 재구성.</span><span>실제 운영 콘솔·실시간 수집 화면 아님</span></div>
+    </div>
+  </section>
+
+  <section class="recovery-section section-pad" id="recovery">
+    <div class="section-intro"><div><p class="eyebrow">MAKE FAILURES TRACEABLE</p><h2>실패도,<br><em>다음 작업의 데이터.</em></h2></div><p>실행이 끝났다는 사실만으로는 부족했다.<br>어느 페이지의 어떤 정보에서 멈췄는지,<br>수정 후 어디부터 다시 볼지 연결.</p></div>
+    <div class="recovery-board"><div class="recovery-main"><div class="recovery-head"><span>CRAWL EXECUTION REVIEW</span><strong>결과 → 확인 → 수정 → 재수행</strong></div><div class="result-ledger"><div class="ledger-header"><span>확인 단위</span><span>남겨야 할 맥락</span><span>다음 작업</span></div><article><span class="ledger-state"><i></i>수행 결과</span><p>성공·실패 상태와 해당 페이지</p><strong>실패 지점 확인</strong></article><article><span class="ledger-state warning"><i></i>상품 정보</span><p>가격·카테고리 등 오류 항목과 내용</p><strong>수집 기준 검토</strong></article><article><span class="ledger-state"><i></i>개발 피드백</span><p>시스템 로그와 샘플 실행 결과</p><strong>코드·설정 수정</strong></article></div><div class="recovery-loop"><div><span>01</span><strong>실패 지점</strong><small>결과·로그 확인</small></div><i>→</i><div><span>02</span><strong>수정과 검증</strong><small>필요한 범위 점검</small></div><i>→</i><div><span>03</span><strong>해당 페이지 재수행</strong><small>다시 실행하고 결과 확인</small></div></div></div><aside class="recovery-side"><span>THE OPERATING QUESTION</span><h3>다시 실행할 때,<br>무엇을 알아야 할까.</h3><p>실패한 페이지.<br>실패한 상품 정보.<br>검토할 오류 내용.</p><div class="feedback-glyph" aria-hidden="true"><i></i><i></i><b>↻</b></div><small>공개 원본의 수행 결과 DB·시스템 로그·개발자 피드백 흐름 기준.</small></aside></div>
+  </section>
+
+  <section class="decisions-section section-pad" id="decisions">
+    <div class="section-intro"><div><p class="eyebrow">THE DECISIONS BEHIND THE FLOW</p><h2>수집 코드를 넘어,<br><em>운영의 단위까지.</em></h2></div><p>다수 쇼핑몰을 하나의 거대한 실행으로 묶기보다,<br>설정·실행·확인의 단위를 나누는 설계.<br>반복 수집과 신규 대상 추가를 함께 고려.</p></div>
+    <div class="decision-grid"><article><div class="decision-symbol split-symbol" aria-hidden="true"><span></span><span></span><span></span></div><span>WORK UNIT</span><h3>작업을 나누는 기준.</h3><p>원본의 100페이지 단위 분할. 쇼핑몰과 페이지 범위가 개별 작업의 맥락으로 이어지는 구조.</p></article><article><div class="decision-symbol field-symbol" aria-hidden="true"><i></i><i></i><i></i></div><span>CONFIGURATION</span><h3>사이트의 차이는 설정에.</h3><p>목록의 주소 패턴과 상품 정보 위치를 확인. 신규 패션몰을 공통 실행 구조에 연결할 수 있는 수집 기준.</p></article><article><div class="decision-symbol loop-symbol" aria-hidden="true">↻</div><span>FEEDBACK</span><h3>오류 이후의 동선.</h3><p>수행 결과와 로그 확인, 샘플 검증, 코드·설정 수정. 필요한 페이지를 다시 실행하는 개발 피드백.</p></article></div>
+    <p class="decision-summary">설계 · 개발 · 운영을 하나의 수집 시스템으로 연결.</p>
+  </section>
+
+  <section class="evidence-section section-pad" id="evidence">
+    <div class="section-intro"><div><p class="eyebrow">THE WORK, IN ITS ORIGINAL FORM</p><h2>화면 뒤에 남은,<br><em>구조와 작업의 기록.</em></h2></div><p>기존 공개 작업 자료의 아키텍처와 개발 피드백.<br>사이트별 상세 수집식은 재노출하지 않고,<br>어떤 문제와 단위를 다뤘는지에 집중.</p></div>
+    <div class="evidence-grid"><figure><button type="button" data-lightbox="./assets/original-architecture.webp" aria-label="기존 크롤링 아키텍처 크게 보기"><img src="./assets/original-architecture.webp" alt="쇼핑몰·스케줄·Lambda 분할과 수집·메시지 큐·MySQL·클라이언트·개발자 피드백이 연결된 기존 공개 아키텍처" width="720" height="405"><span>아키텍처 크게 보기</span></button><figcaption>쇼핑몰·수집 작업·저장·클라이언트의 연결 관계.</figcaption></figure><figure class="catalog-evidence"><div class="catalog-evidence-image"><img src="./assets/original-catalog-crop.webp" alt="기존 상품 목록 구조 확인 자료에서 발췌한 패션 상품 그리드" width="269" height="328"></div><figcaption>상품 목록을 확인하는 원본 자료 일부.<br>구체적인 XPath 수집식은 제외.</figcaption></figure><figure><button type="button" data-lightbox="./assets/original-operation-flow.webp" aria-label="기존 개발 피드백 흐름 크게 보기"><img src="./assets/original-operation-flow.webp" alt="수집 결과와 시스템 로그를 확인하고 개발자가 수정·재수행하는 기존 공개 개발 프로세스" width="720" height="405"><span>개발 피드백 크게 보기</span></button><figcaption>수집 결과·오류 내역·수정·재수행의 작업 흐름.</figcaption></figure></div>
+  </section>
+
+  <section class="closing section-pad"><p class="eyebrow">TURN SCATTERED INFORMATION INTO A SYSTEM</p><h2>흩어진 정보를,<br><em>계속 쓸 수 있는 데이터로.</em></h2><p>수집 자동화부터 실행 구조와 운영 흐름까지.</p><a href="/?inquiry=1" data-inquiry-open class="closing-contact">비슷한 프로젝트 이야기하기</a><div class="case-notes"><p>데이터 엔지니어링 프로젝트 · 설계 / 개발 / 운영<br>참여 시작 2020.12.</p><p>기존 공개 위시켓의 업무 내용·작업 자료 기준.<br>모션 아트워크·운영 보드는 사례 소개용 재구성. 실제 수집·성과 지표를 시연하지 않음.</p></div></section>
+</main>
+<footer class="case-footer"><a href="/">가장들</a><span>DATA ENGINEERING / CLOUD OPERATIONS</span><a href="#top">맨 위로</a></footer>
+<dialog class="artifact-dialog" id="artifact-dialog"><button class="dialog-close" type="button" aria-label="이미지 닫기">닫기</button><img id="artifact-image" alt="선택한 기존 작업 자료 확대 이미지"></dialog>
+<script type="module" src="./case.js"></script>
+</body>
+</html>

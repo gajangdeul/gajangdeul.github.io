@@ -1,0 +1,18 @@
+{
+  "title": "스냅퍼 서비스 재구축",
+  "company": "몬스터컴퍼니 · 스냅퍼",
+  "subtitle": "SNAAAPER / PLATFORM REBUILD",
+  "description": "PC 웹호스팅에서 모바일 AWS를 거쳐, 전체 반응형 서비스로. 포토그래퍼와 사용자를 잇는 플랫폼의 단계적 재구축.",
+  "period": "2016.7.",
+  "role": "서비스 개발 · 클라우드 아키텍처",
+  "color": "#faf9f7",
+  "accent": "#d94a62",
+  "id": "snapper",
+  "cover": "/portfolio/snapper/index.html?cover=1",
+  "detail": "/portfolio/snapper/index.html",
+  "start": "2016-07",
+  "end": "2020-10",
+  "ongoing": false,
+  "contributor": "LEO",
+  "context": "career-project"
+}

@@ -1,0 +1,25 @@
+{
+  "export_date": "2026-12-07",
+  "release": "v38",
+  "source_commit": "7a38623a3d6956f1f3d632b6a18ace95b8afb1a6",
+  "public_file_count": 766,
+  "public_bytes": 57892282,
+  "public_case_count": 14,
+  "build_required": false,
+  "document_root": "public",
+  "external_runtime_resources": [
+    "FormSubmit AJAX API at formsubmit.co",
+    "Google Fonts in portfolio/yanolja-b2b/style.css"
+  ],
+  "inquiry_delivery": {
+    "provider": "FormSubmit AJAX API",
+    "recipient": "yours012@gmail.com",
+    "recipient_config": "public/inquiry-delivery.js",
+    "activation": "One-time recipient email activation required; not verified by packaging",
+    "fallbacks": [
+      "Copy inquiry text",
+      "Open a composed message in the email app"
+    ],
+    "server_or_api_key_required": false
+  }
+}

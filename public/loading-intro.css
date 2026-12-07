@@ -1,0 +1,36 @@
+/* Begin with a full-screen DOS field, then reveal the complete film frame
+   before its final wordmark hold. The approved logo never stays cropped. */
+#loading.loading-intro{position:fixed;inset:0;width:100%;height:100svh;z-index:10000;display:block;overflow:hidden;background:#000;opacity:1;transition:opacity .36s ease;isolation:isolate}
+#loading.loading-intro[hidden]{display:none}
+#loading.loading-intro.is-closing{opacity:0;pointer-events:none}
+#stage[data-intro-open=true]>:not(#loading):not(#error){visibility:hidden}
+.loading-intro-field{position:absolute;inset:-20px;z-index:-1;overflow:hidden;margin:0;color:#18ff4e;opacity:.075;visibility:hidden;font:11px/1.8 "SFMono-Regular",Consolas,monospace;letter-spacing:5px;word-break:break-all;white-space:pre-wrap;pointer-events:none;user-select:none}
+.loading-intro-media{position:absolute;left:50%;top:50%;width:100vw;height:100svh;transform:translate(-50%,-50%);overflow:hidden;background:#000;opacity:0;transition:width .8s ease,height .8s ease}
+.loading-intro-media video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#loading[data-intro-phase=focus] .loading-intro-media{width:min(100vw,177.7778svh);height:min(56.25vw,100svh)}
+.loading-intro-spinner{position:absolute;left:50%;top:50%;width:30px;height:30px;transform:translate(-50%,-50%);opacity:1}
+.loading-intro-spinner:before{content:'';position:absolute;inset:0;border:2px solid #18ff4e24;border-top-color:#18ff4e;border-radius:50%;animation:loading-intro-spin .85s linear infinite}
+@keyframes loading-intro-spin{to{transform:rotate(360deg)}}
+#loading[data-intro-mode=video] .loading-intro-media{opacity:1}
+#loading[data-intro-mode=video] .loading-intro-spinner{opacity:0}
+#loading[data-intro-mode=video] .loading-intro-field{visibility:visible}
+@font-face{font-family:LoadingDOS;src:url('/assets/fonts/galmuri/Galmuri11.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+#loading.loading-intro .loading-intro-status{position:absolute;left:24px;right:24px;top:calc(50% + 31px);z-index:2;margin:0;text-align:center;font-family:LoadingDOS,Consolas,monospace;font-size:12px;font-weight:400;line-height:1.7;letter-spacing:.04em;color:#a6c4af;text-shadow:0 1px 5px #000,0 0 12px #000}
+.loading-status-terminal{display:inline-grid;max-width:100%;text-align:left;white-space:pre}
+.loading-status-reserve,.loading-status-line{grid-area:1/1}
+.loading-status-reserve{visibility:hidden;pointer-events:none;user-select:none}
+.loading-status-cursor{display:inline-block;width:.6em;height:1em;margin-left:.35em;vertical-align:-.13em;background:#18ff4e;animation:loading-status-caret .8s steps(1,end) infinite}
+@keyframes loading-status-caret{0%,49%{opacity:1}50%,100%{opacity:0}}
+.loading-intro-status[data-loading-typing=false] .loading-status-cursor{animation:none}
+.loading-intro-status[data-loading-typing-paused=true] .loading-status-cursor{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.loading-status-cursor{display:none;animation:none}}
+#loading.loading-intro[data-intro-mode=video] .loading-intro-status{top:calc(50% + min(14.0625vw,25svh) + 24px)}
+#loading[data-intro-state=handoff] :is(.loading-intro-field,.loading-intro-spinner,.loading-intro-status),#loading[data-intro-mode=video][data-intro-state=revealing] :is(.loading-intro-field,.loading-intro-spinner,.loading-intro-status){opacity:0;visibility:hidden}
+#loading[data-intro-state=handoff] .loading-intro-media{transition:none}
+#loading[data-intro-state=handoff] .loading-intro-media video{object-fit:fill}
+.loading-intro-retry{position:absolute;left:50%;bottom:max(28px,env(safe-area-inset-bottom));transform:translateX(-50%);border:1px solid #18ff4e;border-radius:999px;padding:12px 22px;min-height:44px;background:#18ff4e;color:#07110b;font:600 13px/1.3 Arial,sans-serif;cursor:pointer}
+.loading-intro-retry[hidden]{display:none}
+.loading-intro-retry:focus-visible{outline:2px solid #18ff4e;outline-offset:5px}
+#stage[data-boot-status=failed] #loading.loading-intro{display:flex;align-items:center;justify-content:center;flex-direction:column}
+@media(orientation:portrait){.loading-intro-field{font-size:10px;line-height:2;letter-spacing:3px;opacity:.06}}
+@media(prefers-reduced-motion:reduce){#loading.loading-intro{transition:none}.loading-intro-field,.loading-intro-media{display:none;transition:none}.loading-intro-spinner:before{animation:none}}

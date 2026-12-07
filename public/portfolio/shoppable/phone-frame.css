@@ -1,0 +1,68 @@
+/* A single dark housing around the supplied, already-rounded 335 × 738 UI.
+   Load after style.css. Shared by hero, gallery and discovery devices. */
+.device {
+  background: #101211;
+  border: 0;
+  outline: 0;
+  border-radius: 15.4% / 7.03%;
+  /* The previous silver inset + offset edge duplicated the baked-in rim. */
+  box-shadow: 0 19px 35px #12151028;
+}
+
+.device::before,
+.device::after {
+  background: #1a1d1b;
+}
+
+.device::before {
+  box-shadow: 0 28px #1a1d1b;
+}
+
+.device .device-viewport {
+  aspect-ratio: 335 / 738;
+  /* Equal physical radii on both axes. Clip the source's outer silver
+     corner glints without scaling, stretching or cropping its app UI. */
+  border-radius: 14.65% / 6.65%;
+  overflow: hidden;
+  border: 0;
+  outline: 0;
+  background: #101211;
+  isolation: isolate;
+  /* Keep rounded clipping in the same compositing plane during rotation. */
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.device .device-viewport > img,
+.device .hero-screen-track > img {
+  display: block;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+}
+
+/* Keep the image-to-item caption above the separate project metadata row. */
+@media(min-width:761px){
+  html:not(.cover) .hero{
+    --hero-device-width:clamp(190px,18vw,275px);
+    --hero-device-top:205px;
+    display:flex;
+    flex-direction:column;
+    min-height:max(940px,calc(var(--hero-device-top) + var(--hero-device-width)*2.22 + 210px));
+  }
+  html:not(.cover) .hero-copy{margin-bottom:50px}
+  html:not(.cover) .hero-meta{margin-top:auto}
+}
+@media(min-width:1600px){
+  html:not(.cover) .hero{--hero-device-top:230px;min-height:max(1060px,calc(var(--hero-device-top) + var(--hero-device-width)*2.22 + 210px))}
+}
+@media(min-width:761px) and (max-width:1100px){
+  html:not(.cover) .hero{--hero-device-width:22vw;--hero-device-top:210px;min-height:max(860px,calc(var(--hero-device-top) + var(--hero-device-width)*2.22 + 210px))}
+}
+.cover .hero-phone{top:12%;width:min(18.5vw,27vh)}
+.cover .phone-label{margin:clamp(10px,1.8vh,18px) -3% 0;gap:10px}
+.cover .phone-label>span{white-space:nowrap}
+/* A compact caption stays legible over the editorial photograph. */
+html.cover .hero .hero-phone>.phone-label{padding:.65vw .8vw;background:#e9f0dff0;border:1px solid #e9f0dfb3;border-radius:.3vw;color:#17220d;box-shadow:0 3px 12px #17220d12}
+html.cover .hero .hero-phone>.phone-label>i{background:transparent;border-color:#17220d45;color:#17220d}

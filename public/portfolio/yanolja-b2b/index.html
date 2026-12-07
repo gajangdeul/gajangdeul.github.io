@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1439f1">
+  <title>야놀자 레저 플랫폼 — 서비스 설계와 주문 개발 | 가장들</title>
+  <meta name="description" content="야놀자 레저 플랫폼의 서비스 기획·플랫폼 개발. 해외 액티비티 B2B 서비스 기획·UX/UI와 해외 레저 주문 시스템·국내 B2B/B2C 리뉴얼 개발 사례.">
+  <script>if(new URLSearchParams(location.search).has('cover'))document.documentElement.classList.add('cover');</script>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./operations-board.css">
+  <link rel="stylesheet" href="./dashboard-redesign.css">
+  <link rel="stylesheet" href="./original-screens-redesign.css">
+<link rel="stylesheet" href="../contribution-badges.css"><link rel="stylesheet" href="../team-contributions.css"><link rel="stylesheet" href="../company-identity.css"></head>
+<body>
+<header class="case-nav"><a href="/" class="wordmark">가장들 <span> / WORKS</span></a><a href="#overview" class="nav-project">YANOLJA ACTIVITY PLATFORM</a><a href="/?inquiry=1" class="inquiry-link">프로젝트 문의 <span>↗</span></a></header>
+<main>
+  <section class="hero" id="top">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="orbital-art" aria-hidden="true"><canvas id="network-globe"></canvas><div class="orbital-word">GLOBAL<br>INVENTORY</div><div class="route-label route-one"><i></i>PROVIDER</div><div class="route-label route-two"><i></i>CHANNEL</div><div class="route-label route-three"><i></i>SELLER</div></div>
+    <div class="hero-copy"><p class="eyebrow project-identity"><strong class="company-name">야놀자</strong><span class="project-category">레저 플랫폼 · B2B</span></p><h1>여행의 연결을,<br><em>운영의 질서로.</em></h1><p class="hero-subtitle">해외 액티비티 B2B 설계·레저 서비스 리뉴얼</p><p class="hero-description">상품과 예약을 정리하는 서비스 설계부터,<br>주문 시스템과 기존 서비스의 개발까지.</p><div class="contribution-badges" aria-label="팀원 담당 업무"><span>서비스 기획</span><span>UX/UI 디자인</span><span>플랫폼·주문 개발</span><span>리뉴얼</span></div><a class="hero-scroll" href="#overview">사례 살펴보기 <span>↓</span></a></div>
+    <div class="hero-console hc-workbench hc-bento" aria-hidden="true">
+      <aside class="hc-icon-rail"><strong>✳<small>YAP</small></strong><span>⌘</span><span class="on">◇</span><span>☷</span><span>↔</span><span>◉</span><i></i><b>↙</b></aside>
+      <div class="hc-bento-main">
+        <div class="hc-bento-top"><div><i>↻</i><i>✓</i><span><b>Y</b> Activity Platform <small>운영 워크스페이스</small></span></div><p><em>✳</em> 공급·판매를 하나로.</p><span class="hc-top-tool">전체 업무 <b>☰</b></span></div>
+        <div class="hc-bento-heading"><h3><span>Activity Operations</span>운영 대시보드 <i>✳</i></h3><div><span>상품 · 옵션⌄</span><b>업무 흐름 ↗</b></div></div>
+        <div class="hc-bento-grid">
+          <article class="hc-count-card hc-soft-card"><div class="hc-card-label"><i></i> 업무 단계 <span>↗</span></div><strong>04<small>FLOW</small></strong><p>등록에서 검수,<br>채널 게시와 판매까지.</p><div class="hc-count-pair"><div><b>03</b><small>상품·옵션·아이템</small></div><div><b>03</b><small>공급자·셀러·채널</small></div></div></article>
+          <article class="hc-signal-card hc-soft-card"><div class="hc-card-label"><i></i> 운영 흐름 <span>⌁</span></div><div class="hc-signal-heading"><b>등록 <em>→</em> 판매</b><span>상태를 연결하는 설계</span></div><div class="hc-bars"><i style="--h:26%;--n:0"></i><i style="--h:29%;--n:1"></i><i style="--h:34%;--n:2"></i><i style="--h:42%;--n:3"></i><i style="--h:58%;--n:4"></i><i class="lime" style="--h:76%;--n:5"></i><i style="--h:80%;--n:6"></i><i style="--h:61%;--n:7"></i><i style="--h:43%;--n:8"></i><i style="--h:34%;--n:9"></i><i style="--h:28%;--n:10"></i><i style="--h:26%;--n:11"></i><i style="--h:25%;--n:12"></i><i style="--h:25%;--n:13"></i><i style="--h:24%;--n:14"></i><i style="--h:27%;--n:15"></i><i style="--h:30%;--n:16"></i><i style="--h:40%;--n:17"></i><i class="lime" style="--h:54%;--n:18"></i><i style="--h:76%;--n:19"></i></div><div class="hc-bar-caption"><span>정보 입력</span><span>검수 · 보완</span><span>게시 · 판매</span></div><div class="hc-signal-tabs"><b>전체</b><span>상품 관리</span><span>예약 · 이용</span><span>정산</span></div><small class="hc-chart-example">업무 흐름 예시</small></article>
+          <article class="hc-review-card hc-soft-card"><div class="hc-card-label"><i></i> 다음 작업 <span>↗</span></div><div class="hc-review-item"><div class="hc-ticket-thumb"><svg viewBox="0 0 60 48"><path d="M0 32L17 17L30 29L43 11L60 30V48H0Z"/><circle cx="13" cy="11" r="5"/></svg></div><div><small>상품 검수</small><b>보완 요청</b><em>오사카 전망대 입장권</em></div></div><div class="hc-card-label hc-task-label"><i></i> 확인할 항목 <span>⊕</span></div><ul><li><i>✓</i><span>상품 · 옵션 정보</span><em>확인</em></li><li><i></i><span>이용 · 판매 조건</span><em>보완</em></li><li><i></i><span>다국어 · 이미지</span><em>검토</em></li></ul></article>
+          <article class="hc-domain-card hc-soft-card"><div><small>CONNECTED BY DESIGN</small><h4>서로 다른 역할을,<br>하나의 규칙으로.</h4><p>상품을 진열하고,<br>옵션을 구매하고,<br>아이템을 이용하는 구조.</p><b>정책 · 정보구조 ↗</b></div><div class="hc-domain-orbit"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="34"/><path d="M50 7A43 43 0 0 1 91 63"/></svg><strong>03<small>처리 단위</small></strong></div></article>
+          <article class="hc-action-card hc-soft-card"><div class="hc-action-copy"><h4>보완 요청을,<br>다음 검수로.</h4><p>상태가 바뀌면,<br>다음 행동도 명확하게.</p></div><div class="hc-action-route"><span>등록 정보 확인</span><i>→</i><b>보완 요청</b><i>→</i><span>재검수</span></div><div class="hc-action-bottom"><div><small>POLICY / OPERATIONS</small><b>정상과 예외,<br>모두 흐름 안에.</b><span>검수 → 승인 / 반려 → 수정</span></div><div class="hc-node-map"><svg viewBox="0 0 140 80"><path d="M13 20H124M48 20V60H111"/><circle cx="13" cy="20" r="5"/><circle cx="48" cy="20" r="5"/><circle cx="86" cy="20" r="5"/><circle cx="124" cy="20" r="5"/><circle cx="48" cy="60" r="5"/><circle cx="80" cy="60" r="5"/><circle cx="111" cy="60" r="5"/></svg><span>처리 · 이력 · 복귀 경로</span></div></div></article>
+          <article class="hc-basis-card"><div class="hc-card-label"><i></i> 정산 기준 <span>↗</span></div><div class="hc-basis-line"><span>입금가</span><i>↔</i><b>판매가</b><small>금액의 관계를 구분</small></div><div class="hc-basis-pair"><div class="hc-soft-card"><small>집계 기준</small><strong>구매일</strong><span>예약과 거래의 시점</span></div><div class="hc-soft-card"><small>이용 기준</small><strong>사용일</strong><span>이용 아이템의 상태</span></div></div></article>
+        </div>
+        <div class="hc-bento-footer"><span>YAP / PRODUCT BLUEPRINT</span><span>원본 업무 구조 기반 화면 재구성</span></div>
+      </div>
+    </div>
+    <div class="hero-meta"><div><span>PROJECT</span><b>야놀자 레저 플랫폼</b></div><div><span>ROLE</span><b>기획·디자인 / 플랫폼·주문 개발</b></div><div><span>PERIOD</span><b>2016.1.</b></div><div><span>FOCUS</span><b>서비스 설계 · 주문 · 리뉴얼</b></div></div>
+    <span class="hero-reconstruction">서비스 관계·운영 화면 재구성</span><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="false">모션 멈춤 <span>Ⅱ</span></button>
+  </section>
+
+  <nav class="chapter-nav" aria-label="사례 목차"><a href="#overview">프로젝트</a><a href="#team-contributions">팀 기여</a><a href="#ecosystem">연결 구조</a><a href="#original-screens">실제 UI</a><a href="#pricing">UX 판단</a><a href="#console">운영 흐름</a><a href="#architecture">정보구조</a><a href="#management">기획·협업</a><a href="#analytics">데이터</a></nav>
+
+  <section class="overview section-pad" id="overview">
+    <div class="section-index"><span>01 / YAP·GP PLANNING CONTEXT</span><span>FROM MANY, TO ONE.</span></div>
+    <div class="overview-grid"><h2 class="reveal">여행 상품의 뒤에는,<br>수많은 연결이 있다.</h2><div class="overview-story reveal"><p>상품을 공급하는 사업자, 판매를 맡는 셀러, 고객과 만나는 채널. 같은 상품을 다루어도 필요한 정보와 처리 권한은 서로 다르다.</p><p>탐색·예약·결제·이용·검증을 잇는 네트워크. 복잡한 거래 관계를 정책과 화면의 기준으로 정리한 글로벌 여행 오픈마켓 어드민 기획.</p><span class="context-tag">JAY / YAP·GP 기획·UX/UI</span></div></div>
+    <div class="project-facts reveal"><div><span>DELIVERY CONTEXT</span><strong>9<span>개월</span></strong><p>원본 포트폴리오의 프로젝트 기간</p></div><div><span>COLLABORATION</span><strong>11<span>명</span></strong><p>프로젝트 전체 참여 인원</p></div><div class="fact-role"><span>CONTRIBUTION</span><strong>기획<br>UX/UI</strong><p>R&amp;D YAP플랫폼사업팀 참여</p></div></div>
+    <div class="evidence-note"><span>PLANNING PROJECT SCOPE</span><p>JAY · YAP·GP 기획·UX/UI. 기간·인원은 개별 기획 프로젝트 기준.</p></div>
+  </section>
+
+  <section class="team-contributions" id="team-contributions" data-team-case="yanolja"></section>
+
+  <section class="ecosystem section-pad" id="ecosystem">
+    <div class="section-index"><span>02 / ECOSYSTEM</span><span>ONE CONNECTION. MANY CHANNELS.</span></div>
+    <div class="ecosystem-intro"><h2 class="reveal">한 번의 연동,<br>더 넓은 판매 접점.</h2><p class="reveal">공급·판매·채널의 경계를 정리하고,<br>각 주체가 해야 할 일을 분명하게.<small>2019 원본의 서비스 관계와 플랫폼 목표를 바탕으로 한 도식</small></p></div>
+    <div class="network-board reveal">
+      <div class="network-topline"><span>LEISURE MARKETPLACE / SERVICE RELATIONS</span><span><i class="signal-dot"></i> 공급에서 판매까지</span></div>
+      <div class="ecosystem-map">
+        <svg class="network-wires" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true"><path d="M150 90C260 90 230 155 360 155M150 300C260 300 240 245 360 245M150 90C240 90 240 245 360 245M440 155C530 155 515 210 600 210M440 245C530 245 515 210 600 210M700 210C800 210 760 90 900 90M700 210H900M700 210C800 210 770 330 900 330"/><g class="wire-signal"><path d="M150 90C260 90 230 155 360 155M440 155C530 155 515 210 600 210M700 210C800 210 760 90 900 90"/><path style="--delay:-2s" d="M150 300C260 300 240 245 360 245M440 245C530 245 515 210 600 210M700 210C800 210 770 330 900 330"/></g></svg>
+        <div class="actor-column providers"><span class="column-label">01 / PROVIDER</span><button type="button" class="actor-card" data-actor="provider"><span class="actor-glyph">↗</span><strong>공급자</strong><small>시설 · 액티비티 · 투어</small></button><span class="actor-foot">상품을 만드는 사업자</span></div>
+        <div class="actor-column sellers"><span class="column-label">02 / SELLER</span><button type="button" class="actor-card" data-actor="seller"><span class="actor-glyph">◇</span><strong>셀러</strong><small>개별 사업자 · 도매사</small></button><span class="actor-foot">상품과 판매 조건 관리</span></div>
+        <div class="actor-column platform"><span class="column-label">03 / PLATFORM</span><button type="button" class="platform-core" data-actor="platform" aria-pressed="true"><span>YAP</span><strong>Activity<br>Platform</strong><i>상품 · 주문 · 상태</i></button><span class="actor-foot">업무 규칙과 연동의 접점</span></div>
+        <div class="actor-column channels"><span class="column-label">04 / CHANNEL</span><div class="channel-stack"><button type="button" data-actor="channel"><i>↗</i><span>여행 판매 채널</span></button><button type="button" data-actor="channel"><i>↗</i><span>커머스 · 예약 채널</span></button><button type="button" data-actor="channel"><i>↗</i><span>제휴 서비스</span></button></div><span class="actor-foot">고객과 만나는 판매 접점</span></div>
+      </div>
+      <div class="network-detail" aria-live="polite"><span id="actor-label">PLATFORM</span><p id="actor-detail">공급·판매·채널을 연결하는 공통 플랫폼. 상품과 주문의 흐름을 연결하고 운영 기준을 정리하는 접점.</p><b aria-hidden="true">↗</b></div>
+    </div>
+  </section>
+
+  <section class="original-screens section-pad osr-section" id="original-screens">
+  <div class="section-index"><span>03 / OPERATING INTERFACES</span><span>ORDER. REDEMPTION. SETTLEMENT.</span></div>
+  <div class="osr-section-heading"><h2 class="reveal">주문과 정산,<br>다음 행동이 보이게.</h2><div class="reveal"><p>채널 주문과 옵션, 실제 이용과 처리 이력.<br>업무의 맥락을 정리한 두 개의 운영 화면.</p><span>보관 설계 기반 화면 재구성</span></div></div>
+
+  <div class="osr-showcase reveal">
+    <article class="osr-window osr-order" aria-label="주문 상세 화면 재구성">
+      <aside class="osr-rail" aria-hidden="true"><strong>✳<small>YAP</small></strong><span>▦</span><span class="is-on">☷</span><span>◇</span><span>↔</span><i></i><b>↙</b></aside>
+      <div class="osr-window-content">
+        <div class="osr-topline"><span><i></i> 운영 워크스페이스</span><span>주문관리 / 상세내역</span><b aria-hidden="true">☰</b></div>
+        <div class="osr-window-heading"><h3><span>Order information</span>주문 상세내역</h3><i aria-hidden="true">✳</i></div>
+        <div class="osr-tabs" role="tablist" aria-label="주문 상세 정보"><button type="button" role="tab" id="osr-basic-tab" aria-controls="osr-basic" aria-selected="true" data-osr-tab="basic">기본 정보</button><button type="button" role="tab" id="osr-option-tab" aria-controls="osr-option" aria-selected="false" tabindex="-1" data-osr-tab="option">옵션 · 이용</button><button type="button" role="tab" id="osr-history-tab" aria-controls="osr-history" aria-selected="false" tabindex="-1" data-osr-tab="history">처리 이력</button></div>
+
+        <div class="osr-tab-panel" id="osr-basic" role="tabpanel" aria-labelledby="osr-basic-tab" data-osr-panel="basic">
+          <div class="osr-info-grid">
+            <div class="osr-card osr-channel-card"><div class="osr-card-title"><i></i><h4>주문 정보</h4><span>CHANNEL ORDER</span></div><dl class="osr-definition-grid"><div><dt>주문일시</dt><dd><span class="osr-mask" aria-label="비공개"></span></dd></div><div><dt>주문채널</dt><dd>판매 채널 연결</dd></div><div><dt>주문번호</dt><dd><span class="osr-mask" aria-label="비공개"></span></dd></div><div><dt>쿠폰번호</dt><dd><span class="osr-mask" aria-label="비공개"></span></dd></div></dl></div>
+            <div class="osr-card"><div class="osr-card-title"><i></i><h4>상품 정보</h4><span>↗</span></div><dl class="osr-field-list"><div><dt>상품명</dt><dd>등록 상품 정보</dd></div><div><dt>옵션명</dt><dd>구매한 옵션</dd></div><div><dt>유효기간</dt><dd>이용 조건 확인</dd></div><div><dt>바코드</dt><dd><span class="osr-mask" aria-label="비공개"></span></dd></div></dl></div>
+            <div class="osr-card osr-customer-card"><div class="osr-card-title"><i></i><h4>고객 정보</h4><span>↗</span></div><dl class="osr-field-list"><div><dt>주문자명</dt><dd>비공개</dd></div><div><dt>주문자 연락처</dt><dd>비공개</dd></div><div><dt>이용자명</dt><dd>비공개</dd></div><div><dt>이용자 연락처</dt><dd>비공개</dd></div></dl><p class="osr-privacy-note">개인 식별값은 공개하지 않음</p></div>
+          </div>
+          <div class="osr-context-strip"><div><small>ONE ORDER, CONNECTED CONTEXT</small><p>주문과 실제 이용을<br><b>같은 맥락에서.</b></p></div><div class="osr-context-nodes" aria-label="주문에서 옵션과 이용 정보로 연결"><span>주문</span><i>→</i><span>옵션</span><i>→</i><b>이용</b></div></div>
+        </div>
+
+        <div class="osr-tab-panel" id="osr-option" role="tabpanel" aria-labelledby="osr-option-tab" data-osr-panel="option" hidden>
+          <div class="osr-card"><div class="osr-card-title"><i></i><h4>옵션 정보</h4><span>ITEM CONTEXT</span></div><dl class="osr-definition-grid"><div><dt>쿠폰번호</dt><dd><span class="osr-mask" aria-label="비공개"></span></dd></div><div><dt>옵션 주문번호</dt><dd><span class="osr-mask" aria-label="비공개"></span></dd></div><div><dt>셀러</dt><dd>판매 주체 연결</dd></div><div><dt>공급사</dt><dd>공급 주체 연결</dd></div><div><dt>옵션정보</dt><dd>선택한 옵션</dd></div><div><dt>가격</dt><dd>금액 비공개</dd></div><div><dt>채널상태</dt><dd>판매 채널 상태</dd></div><div><dt>연동사상태</dt><dd>연동 상태 확인</dd></div></dl></div>
+          <div class="osr-state-grid"><div class="osr-card"><small>사용처리</small><b>사용완료</b><span>미사용 / 사용완료</span></div><div class="osr-card"><small>복원처리</small><b>복원함</b><span>복원안함 / 복원함</span></div><div class="osr-card"><small>취소처리</small><b>취소완료</b><span>취소안함 / 취소완료</span></div></div>
+          <div class="osr-card osr-sms-row"><div><small>고객 안내</small><b>SMS</b></div><p>옵션별 이용 · 취소 정보와 안내 연결</p><span aria-hidden="true">↗</span></div>
+          <p class="osr-panel-note">원본 화면의 상태 선택 항목을 보여주는 재구성. 실제 주문의 처리 결과가 아님.</p>
+        </div>
+
+        <div class="osr-tab-panel" id="osr-history" role="tabpanel" aria-labelledby="osr-history-tab" data-osr-panel="history" hidden>
+          <div class="osr-history-heading"><span>TRACE THE CONTEXT</span><h4>처리 이후에도,<br>이력이 남도록.</h4></div>
+          <div class="osr-card osr-history-card"><i aria-hidden="true">↗</i><div><small>CHANGE HISTORY</small><h4>수정 이력</h4><p>주문 · 옵션의 수정 내역을 확인하는 영역</p><span class="osr-mask osr-mask-long" aria-label="원본 상세값 비공개"></span></div></div>
+          <div class="osr-card osr-history-card"><i aria-hidden="true">＋</i><div><small>OPERATION MEMO</small><h4>메모 이력</h4><p>운영 맥락을 이어가는 메모 영역</p><span class="osr-mask osr-mask-long" aria-label="원본 메모값 비공개"></span></div></div>
+          <div class="osr-history-foot"><span>관련 옵션 모두 보기</span><b aria-hidden="true">↗</b></div>
+        </div>
+        <div class="osr-window-footer"><span>ORDER / OPTION / REDEMPTION</span><span>보관 설계 기반 재구성</span></div>
+      </div>
+    </article>
+
+    <article class="osr-window osr-settings" aria-label="정산 설정 화면 재구성">
+      <aside class="osr-rail" aria-hidden="true"><strong>✳<small>YAP</small></strong><span>▦</span><span>☷</span><span>◇</span><span class="is-on">↔</span><i></i><b>↙</b></aside>
+      <div class="osr-window-content">
+        <div class="osr-topline"><span><i></i> 운영 워크스페이스</span><span>정산관리 / 설정</span><b aria-hidden="true">☰</b></div>
+        <div class="osr-window-heading"><h3><span>Settlement settings</span>정산 설정</h3><i aria-hidden="true">✳</i></div>
+        <div class="osr-card osr-account-card"><div class="osr-card-title"><i></i><h4>정산 계좌정보</h4><span>01</span></div><div class="osr-account-fields"><span>은행 선택 <i>⌄</i></span><b>계좌정보 비공개</b></div><p>은행과 정산 계좌를 연결하는 입력 구조</p></div>
+        <div class="osr-card osr-basis-card"><div class="osr-card-title"><i></i><h4>정산 기준</h4><span>02</span></div><div class="osr-choice-pair" role="group" aria-label="정산 기준 예시"><button type="button" aria-pressed="true" data-osr-basis="purchase"><i></i><b>구매일</b><span>구매 시점을 기준으로</span></button><button type="button" aria-pressed="false" data-osr-basis="redemption"><i></i><b>사용일</b><span>실제 이용을 기준으로</span></button></div><p class="osr-setting-note" data-osr-basis-note aria-live="polite">구매일 기준의 정산 조건 확인</p></div>
+        <div class="osr-card osr-period-card"><div class="osr-card-title"><i></i><h4>정산 기간</h4><span>03</span></div><div class="osr-period-options" role="group" aria-label="정산 기간 예시"><button type="button" aria-pressed="true" data-osr-period="fortnight">2주 단위</button><button type="button" aria-pressed="false" data-osr-period="month">1달 단위</button></div><p class="osr-setting-note" data-osr-period-note aria-live="polite">매월 2·4주차에 정산하는 조건</p></div>
+        <div class="osr-card osr-currency-card"><div class="osr-card-title"><i></i><h4>화폐 설정</h4><span>04</span></div><div><b>KRW <span>원화</span></b><i aria-hidden="true">⌄</i></div></div>
+        <div class="osr-settings-summary"><i aria-hidden="true">✳</i><p>서로 다른 정산 조건을,<br><b>분명한 설정으로.</b></p></div>
+        <div class="osr-window-footer"><span>BASIS / PERIOD / CURRENCY</span><span>설정 예시 · 실제 저장 없음</span></div>
+      </div>
+    </article>
+  </div>
+  <div class="osr-source-links"><span>2018 YAP / GP 보관 설계 기반 화면 재구성 · 개인 식별값·실제 금액·메모 내용 비공개</span><div><a href="./assets/order-detail-original-redacted.webp" target="_blank" rel="noopener">주문 상세 원본 <i>↗</i></a><a href="./assets/settlement-settings-original.webp" target="_blank" rel="noopener">정산 설정 원본 <i>↗</i></a></div></div>
+</section>
+
+  <section class="pricing-design section-pad" id="pricing">
+    <div class="pricing-copy reveal"><p class="eyebrow">A REAL UX DECISION / 2018.11</p><h2>정산 기준이 달라지면,<br><em>입력도 달라져야 한다.</em></h2><p>입금가 정산과 판매가 정산은 필요한 정보가 다르다.<br>불필요한 입력은 숨기고, 금액의 관계는 더 선명하게.</p><div class="pricing-insight"><span>DESIGN DECISION</span><p>판매가 기준에는 입금가 입력 제외.<br>기준에 따라 옵션 가격의 필드를 분기.</p></div><a class="pricing-source" href="./assets/pricing-decision-original.webp" target="_blank" rel="noopener">당시 가격 설정 개선안 보기 <span>↗</span></a></div>
+    <div class="pricing-demo reveal"><div class="pricing-demo-top"><span>PRICING WORKSPACE</span><small>원본 판단의 인터랙션 재구성</small></div><div class="pricing-workbench-heading"><h3>가격의 관계를,<br>명확하게.</h3><span>기준이 바뀌면<br>필요한 입력도 다르게.</span></div><fieldset class="pricing-toggle"><legend>정산 기준 선택</legend><label><input type="radio" name="pricing-basis" value="deposit" checked><span>입금가 기준</span></label><label><input type="radio" name="pricing-basis" value="retail"><span>판매가 기준</span></label></fieldset><div class="pricing-workbench-grid"><div class="pricing-fields"><div class="price-field"><span>정상가 <small>선택</small></span><b>KRW</b><i>금액 입력</i></div><div class="price-field deposit-field" id="deposit-field"><span>입금가</span><b>KRW</b><i>금액 입력</i></div><div class="price-explanation" id="deposit-explanation" hidden>판매가 기준에서는<br>입금가를 따로 입력하지 않음.</div><div class="price-field sale-field"><span>판매가</span><b>KRW</b><i>금액 입력</i></div></div><div class="pricing-rule" aria-live="polite"><span>RELATIONSHIP / 가격의 관계</span><p id="pricing-rule-text">입금가 + 수수료(GP·채널) = 판매가</p></div></div><div class="pricing-note"><span>↳</span><p id="pricing-rule-note">입금가 기준: 수수료를 반영한 판매가 관계 확인.<br>기준·통화·유효성 규칙을 입력 구조에 연결.</p></div></div>
+  </section>
+
+  <section class="operations section-pad" id="console">
+    <div class="section-index"><span>04 / OPERATIONS</span><span>MAKE THE NEXT ACTION CLEAR.</span></div>
+    <div class="operations-heading"><h2 class="reveal">복잡한 상태 속에서도,<br><em>다음 할 일은 명확하게.</em></h2><p class="reveal">상품 등록부터 정산까지.<br>완료된 일보다, 처리해야 할 일을 먼저 보여주는 운영 경험.</p></div>
+    <div class="console-wrap reveal">
+      <div class="reconstruction-label"><span><i></i> 업무 흐름 재구성</span><p>원본 기획의 단계를 설명하는 시연 화면 · 당시 구현 화면 아님</p></div>
+      <div class="board-strip"><div><span class="board-symbol">✳</span><b>운영 설계 보드</b><span class="board-strip-divider"></span><span>정책에서 화면으로</span></div><div><span><i></i>선택한 업무의 상태·규칙·예외 확인</span><b>YAP / PRODUCT BLUEPRINT</b></div></div>
+      <div class="ops-console blueprint-board">
+        <aside class="ops-sidebar"><b class="ops-logo">yap<span>activity platform</span></b><span class="workspace-label">OPERATIONS WORKSPACE</span><div class="side-item active"><span>▦</span>운영 현황</div><div class="side-item"><span>◇</span>상품 관리</div><div class="side-item"><span>☷</span>예약 · 이용</div><div class="side-item"><span>↔</span>정산 관리</div><div class="sidebar-bottom"><i></i><span>셀러 / 운영 화면</span></div></aside>
+        <div class="ops-main"><div class="ops-toolbar"><span>운영 현황 <i>/</i> 업무 흐름</span><span class="demo-badge">시연용 예시</span></div><div class="ops-header"><div><p>WORKFLOW EXPLORER</p><h3 id="console-title">상품을 판매 가능한 상태로.</h3></div><div class="ops-avatar">↗</div></div><div class="dashboard-overview" aria-label="운영 정보 구조"><article><div class="dashboard-card-label"><span>업무의 단계</span><i>↗</i></div><strong>04<small>STEPS</small></strong><p>각 업무의 처리 단계</p></article><article><div class="dashboard-card-label"><span>연결된 업무</span><i>◇</i></div><strong>03<small>WORKFLOWS</small></strong><p>상품 · 예약 · 정산</p></article><article class="dashboard-model-card"><div class="dashboard-card-label"><span>하나의 기준으로</span><i>✳</i></div><div class="dashboard-model-line"><span>상태</span><i>→</i><span>다음 처리</span></div><p>업무의 위치와 행동을 함께.</p></article></div><div class="ops-tabs" role="tablist" aria-label="운영 업무 선택"><button type="button" role="tab" id="tab-product" aria-controls="console-panel" aria-selected="true" data-workflow="product"><i>01</i>상품 · 검수</button><button type="button" role="tab" id="tab-booking" aria-controls="console-panel" aria-selected="false" data-workflow="booking" tabindex="-1"><i>02</i>예약 · 이용</button><button type="button" role="tab" id="tab-settlement" aria-controls="console-panel" aria-selected="false" data-workflow="settlement" tabindex="-1"><i>03</i>정산</button></div>
+          <div id="console-panel" class="console-panel" role="tabpanel" aria-labelledby="tab-product"><article class="dashboard-flow-card"><div class="board-region-label"><span>A / STATE TRANSITION</span><span>상태와 처리 단계</span></div><div class="flow-stepper" id="flow-stepper"><span class="completed">정보 입력</span><i>→</i><span class="current">상품 검수</span><i>→</i><span>채널 게시</span><i>→</i><span>판매</span></div></article><article class="dashboard-table-card"><div class="ops-table-title"><strong id="table-title">상태별 상품 목록</strong><span>행을 선택해 정책 확인 ↗</span></div><div class="ops-table"><div class="ops-row ops-row-head"><span>상품 / 작업</span><span>현재 상태</span><span>다음 처리</span><span>담당</span></div><div id="ops-rows"></div></div></article><div class="action-insight"><i>↗</i><p id="console-insight">검수 결과와 보완할 항목을 함께 표시. 승인과 수정 요청의 경로를 분리해 다음 작업의 혼동 방지.</p></div>
+            <div class="board-modules"><article class="entity-module"><div class="board-region-label"><span>B / ENTITY</span><i>↗</i></div><h4>처리 단위의 계층</h4><div class="entity-tree"><span>상품<small>진열</small></span><i>↳</i><span>옵션<small>구매</small></span><i>↳</i><span>아이템<small>이용·정산</small></span></div></article><article class="exception-module"><div class="board-region-label"><span>C / EXCEPTION</span><i>↲</i></div><h4 id="board-exception-title">승인 이후의 경로</h4><svg viewBox="0 0 340 86" aria-hidden="true"><path d="M20 25H112Q126 25 126 39V58Q126 71 142 71H260M126 25H318"/><circle cx="20" cy="25" r="4"/><circle cx="126" cy="25" r="6"/><circle cx="318" cy="25" r="4"/><circle cx="260" cy="71" r="4"/></svg><div class="exception-node-labels"><span id="exception-entry">검수</span><span id="exception-primary">승인 → 게시</span><span id="exception-return">수정 → 재검수</span></div></article></div>
+          </div>
+        </div>
+        <aside class="blueprint-inspector" aria-live="polite"><div class="inspector-top"><span>POLICY INSPECTOR</span><i>↗</i></div><div class="inspector-identity"><span id="inspector-category">PRODUCT / REVIEW</span><h4 id="inspector-title">타이베이 도심 워킹투어</h4><div><span class="inspector-status" id="inspector-status">검수 대기</span><small id="inspector-owner">운영</small></div></div><div class="inspector-section"><span>01 / DATA STRUCTURE</span><h5>확인할 정보</h5><ul id="inspector-fields"><li>상품 · 옵션 정보</li><li>이용 · 판매 조건</li><li>이미지 · 다국어 정보</li></ul></div><div class="inspector-section"><span>02 / NEXT ACTION</span><div class="inspector-action"><i>↗</i><b id="inspector-action">정보 검토</b></div><p id="inspector-policy">등록된 상품의 필수 정보와 이용 조건을 확인한 뒤 승인 또는 보완 요청.</p></div><div class="inspector-note"><span>POLICY NOTE</span><p id="inspector-exception">반려 사유와 수정할 정보를 함께 전달하고 재검수 경로로 복귀.</p></div><div class="inspector-source"><i></i><p>원본 정책·업무 흐름 기반<br>사례 설명용 시연 데이터</p></div></aside>
+      </div>
+      <div class="board-key"><span><i class="key-selected"></i>선택한 업무</span><span><i class="key-policy"></i>정책·승인 기준</span><span><i class="key-exception"></i>예외·복귀 경로</span><p>실제 매출·거래량·처리 시간 수치 미사용</p></div>
+    </div>
+    <div class="operation-principles"><article class="reveal"><span>01 / STATUS</span><h3>상태를 먼저.</h3><p>등록·승인·검수·게시.<br>업무의 현재 위치를 같은 언어로 표현.</p></article><article class="reveal"><span>02 / ACTION</span><h3>행동을 가깝게.</h3><p>수정 요청과 재등록, 예약과 이용 확인.<br>상태에 맞는 다음 작업 연결.</p></article><article class="reveal"><span>03 / EXCEPTION</span><h3>예외도 흐름 안에.</h3><p>반려·취소·정산 불일치.<br>실패 이후의 복귀 경로까지 설계.</p></article></div>
+  </section>
+
+  <section class="policy section-pad" id="policy">
+    <div class="policy-copy reveal"><p class="eyebrow">ROLE &amp; POLICY DESIGN</p><h2>같은 상품.<br>다른 권한.</h2><p>셀러는 상품 등록·주문·사용 처리·정산의 주체.<br>공급자에게 위임할 수 있는 권한과 플랫폼의 승인 기준까지, 화면 이전에 필요한 업무 규칙.</p><span class="small-note">원본 셀러 정책의 핵심 관계를 설명하기 위한 재구성</span></div>
+    <div class="policy-cards reveal"><div class="policy-card supplier-card"><span>PROVIDER</span><h3>공급자</h3><p>시설 · 이용 조건</p><i>↗</i></div><div class="delegation"><span>처리 권한 위임</span><svg viewBox="0 0 400 60" aria-hidden="true"><path d="M10 30H390M380 20L390 30 380 40M20 20L10 30 20 40"/></svg></div><div class="policy-card seller-card"><span>SELLER</span><h3>셀러</h3><p>상품 · 주문 · 이용 · 정산</p><i>◇</i></div><div class="policy-foot"><span>PLATFORM</span><b>승인 기준과 정보 수정 정책</b><i>↳</i></div></div>
+  </section>
+
+  <section class="architecture section-pad" id="architecture">
+    <div class="section-index"><span>05 / INFORMATION ARCHITECTURE</span><span>RULES BECOME AN EXPERIENCE.</span></div><div class="architecture-heading"><h2 class="reveal">하나의 업무가<br>끝까지 이어지는 구조.</h2><p class="reveal">주체·상품·주문을 따로 보지 않고,<br>정상 처리와 예외 경로를 같은 서비스 맵 안에서 정리.</p></div>
+    <div class="domain-model reveal"><div class="domain-caption"><span>PRODUCT / OPTION / ITEM</span><p>진열·구매·이용의 단위를 나누는 원본 상품 구조</p></div><div class="domain-layers"><article><span>DISPLAY UNIT</span><h3>상품<span>딜</span></h3><p>고객에게 보여지는 구성</p><div>상품 정보 · 판매 채널</div></article><i aria-hidden="true">↘</i><article><span>PURCHASE UNIT</span><h3>옵션</h3><p>구매·취소·환불의 단위</p><div>선택 조건 · 구매 정보</div></article><i aria-hidden="true">↘</i><article><span>OPERATION UNIT</span><h3>아이템</h3><p>현장 사용 처리·정산 집계의 단위</p><div>입금가 · 재고 · 예약 · 이용 조건</div></article></div><a href="./assets/product-model-original.webp" target="_blank" rel="noopener">당시 상품 구성 기획안 보기 <b>↗</b></a></div>
+    <div class="service-map reveal" role="img" aria-label="계정·셀러 등록, 상품 등록·검수, 판매 채널, 예약·이용 확인, 정산이 연결되고 반려·취소·금액 불일치의 복귀 경로가 있는 업무 구조">
+      <div class="map-caption"><span>SELLER JOURNEY / LOGICAL FLOW</span><span>서비스 업무 구조 · 기술 인프라 구성도 아님</span></div>
+      <div class="map-lane"><span class="lane-name">SET UP</span><div class="map-node"><small>01 / ACCESS</small><b>계정 · 셀러 등록</b><span>회원 정보 · 사업자 정보</span></div><i class="map-arrow">→</i><div class="map-node decision-node"><small>POLICY GATE</small><b>등록 승인</b><span>승인 기준 확인</span></div><i class="map-arrow">→</i><div class="map-node"><small>02 / INVENTORY</small><b>상품 정보 입력</b><span>상품 · 옵션 · 이용 조건</span></div></div>
+      <div class="map-exception"><span>반려 → 정보 수정 · 재등록</span><i>↲</i></div>
+      <div class="map-lane"><span class="lane-name">DISTRIBUTE</span><div class="map-node decision-node"><small>CONTENT GATE</small><b>상품 검수</b><span>승인 / 수정 요청</span></div><i class="map-arrow">→</i><div class="map-node featured-node"><small>03 / DISTRIBUTION</small><b>채널 게시</b><span>판매 접점과 상품 연결</span></div><i class="map-arrow">→</i><div class="map-node"><small>04 / BOOKING</small><b>예약 · 이용 확인</b><span>예약 완료 · 안내</span></div></div>
+      <div class="map-exception"><span>취소 요청 → 규정 확인 · 환불 안내</span><i>↲</i></div>
+      <div class="map-lane"><span class="lane-name">CLOSE</span><div class="map-node"><small>05 / REDEMPTION</small><b>이용 완료 처리</b><span>주문과 이용 상태 연결</span></div><i class="map-arrow">→</i><div class="map-node decision-node"><small>RECONCILIATION</small><b>정산 금액 확인</b><span>불일치 → 재정산</span></div><i class="map-arrow">→</i><div class="map-node"><small>06 / SETTLEMENT</small><b>승인 · 대금 지급</b><span>정산 주체의 확인</span></div></div>
+      <div class="map-legend"><span><i></i> 기본 업무</span><span><i></i> 정책 · 승인</span><span><i></i> 채널 접점</span><p>원본 셀러 플로우를 읽기 쉽게 재편집</p></div>
+    </div>
+    <a class="original-link" href="./assets/seller-flow-original.webp" target="_blank" rel="noopener">당시 셀러 업무 플로우 보기 <span>↗</span></a>
+    <div class="role-architecture reveal"><div><p class="eyebrow">A DIFFERENT WORKSPACE FOR EACH ROLE</p><h3>셀러 · 채널 · 운영.<br>역할별로 나눈 작업 공간.</h3><p>상품·주문·정산의 기본 축을 공유하되,<br>관리 범위와 승인 책임은 분리한 실제 메뉴 구조.</p></div><a href="./assets/menu-structure-original.webp" target="_blank" rel="noopener"><img src="./assets/menu-structure-original.webp" width="2048" height="988" loading="lazy" alt="원본 Sketch의 GP HOME, 셀러 관리자, 채널 관리자, 운영 관리자, 홈 티켓 메뉴 구조도"><span>원본 메뉴 구조도 크게 보기 ↗</span></a></div>
+  </section>
+
+  <section class="management section-pad" id="management">
+    <div class="section-index"><span>06 / JAY · PLANNING &amp; COORDINATION</span><span>ALIGN THE RULES, THEN THE SCREENS.</span></div>
+    <div class="management-grid"><div class="management-heading reveal"><h2>정책과 화면 사이,<br>합의할 기준을<br><em>남기는 일.</em></h2><p>이해관계자가 많은 B2B 서비스.<br>구조·정책·화면 설계를 연결해 개발과 운영이 같은 업무를 바라볼 수 있도록.</p><div class="pm-scope"><span>담당 역할</span><b>서비스 기획 · UX/UI 디자인</b></div><small>원본 기획 산출물을 프로젝트 조율 관점으로 정리</small></div><ol class="planning-list"><li class="reveal"><span>01</span><div><p>DEFINE THE ACTORS</p><h3>참여 주체와 책임 정리</h3><p>공급자·셀러·플랫폼·판매 채널의 관계, 상품과 주문을 처리하는 주체의 구조화.</p><b>산출물 / 서비스 관계도</b></div></li><li class="reveal"><span>02</span><div><p>MAKE THE RULES EXPLICIT</p><h3>권한과 승인 정책 문서화</h3><p>셀러 등록·정보 수정·권한 위임. 필수 입력과 변경 가능 여부를 화면 정의와 연결.</p><b>산출물 / 사용자·필드 정책 기획서</b></div></li><li class="reveal"><span>03</span><div><p>DESIGN THE ENTIRE FLOW</p><h3>정상 흐름과 예외를 함께</h3><p>상품 검수·예약·이용·정산의 상태와 취소·반려·재정산의 복귀 경로 정리.</p><b>산출물 / 업무 플로우 · 정보구조</b></div></li><li class="reveal"><span>04</span><div><p>TRANSLATE TO INTERFACES</p><h3>정책을 화면의 기준으로</h3><p>필드·상태·처리 주체를 UX/UI와 화면 설계에 연결. 복잡한 업무의 판단 기준 공유.</p><b>산출물 / 화면 설계 · UX/UI</b></div></li></ol></div>
+  </section>
+
+  <section class="analytics section-pad" id="analytics">
+    <div class="section-index"><span>07 / ANALYTICS DESIGN</span><span>SEE WHERE THE FLOW STOPS.</span></div><div class="analytics-heading"><h2 class="reveal">거래의 크기보다,<br>멈춘 지점부터.</h2><p class="reveal">어떤 상태에서 일이 쌓이는지,<br>어떤 이유로 되돌아가는지.<br>업무 흐름을 지표와 이벤트의 구조로 해석한 분석 설계.</p></div>
+    <div class="analytics-workbench reveal"><div class="analytics-tabs" role="tablist" aria-label="분석 관점 선택"><button type="button" role="tab" id="metric-review" aria-selected="true" aria-controls="metric-panel" data-metric="review">검수 병목</button><button type="button" role="tab" id="metric-cancel" aria-selected="false" aria-controls="metric-panel" data-metric="cancel" tabindex="-1">예약 취소</button><button type="button" role="tab" id="metric-settlement" aria-selected="false" aria-controls="metric-panel" data-metric="settlement" tabindex="-1">정산 예외</button></div><div class="analysis-grid" id="metric-panel" role="tabpanel" aria-labelledby="metric-review"><div class="analysis-copy"><span class="analysis-label">MEASUREMENT FRAMEWORK</span><h3 id="metric-title">검수까지, 어디에서 지연되는가.</h3><p id="metric-description">등록 요청부터 승인까지의 상태 변경 시각을 연결하고, 보완 요청의 사유를 함께 분류.</p><div class="formula"><small>관찰 지표</small><b id="metric-formula">승인 시각 − 검수 요청 시각</b></div><div class="decision-key"><span>NEXT QUESTION</span><p id="metric-question">입력 누락과 정책 불명확 중,<br>어떤 문제가 반복되는가?</p></div></div><div class="analysis-chart"><div class="chart-title"><span id="chart-label">검수 상태 · 소요 흐름</span><span>분석 설계</span></div><svg viewBox="0 0 680 320" class="trend-chart" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">업무 상태의 추이 표현 예시</title><desc id="chart-desc">운영 상태를 추이로 분석하기 위한 시각화 형식 예시. 실제 측정값이나 성과를 나타내지 않으며 수치 축을 사용하지 않음.</desc><defs><linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c8f578" stop-opacity=".22"/><stop offset="1" stop-color="#c8f578" stop-opacity="0"/></linearGradient></defs><g class="chart-guides"><path d="M28 50H650M28 110H650M28 170H650M28 230H650M28 290H650"/></g><path class="chart-area" d="M28 245C90 245 90 220 150 220S240 90 300 90S400 180 460 180S570 135 650 135V290H28Z"/><path class="chart-line" d="M28 245C90 245 90 220 150 220S240 90 300 90S400 180 460 180S570 135 650 135"/><path class="chart-focus" d="M300 45V290"/><circle class="chart-focus-dot" cx="300" cy="90" r="7"/><circle class="chart-focus-ring" cx="300" cy="90" r="16"/></svg><div class="chart-event-labels"><span id="event-one">검수 요청</span><span id="event-two">보완 요청</span><span id="event-three">승인</span></div><div class="chart-disclaimer"><i></i><span>추이 표현 예시 · 실제 운영 수치 아님</span></div></div></div><div class="event-chain"><span>EVENT</span><b id="event-start">review_requested</b><i>→</i><b id="event-middle">revision_requested</b><i>→</i><b id="event-end">product_approved</b><small>상태 · 시각 · 사유를 같은 단위로 기록하는 설계</small></div></div>
+    <p class="analysis-note">이 섹션은 현재 사례 소개를 위해 재구성한 분석 설계. 실제 계측 적용·대시보드 구현·성과 달성을 의미하지 않음.</p>
+  </section>
+
+  <section class="archive section-pad" id="archive"><div class="section-index"><span>08 / ORIGINAL ARTIFACTS</span><span>THE THINKING, IN ITS ORIGINAL FORM.</span></div><div class="archive-heading"><h2 class="reveal">화면보다 먼저,<br>설계의 흔적.</h2><p class="reveal">2019 프로젝트 기록와 보관된 YAP 기획 자료.<br>설명용 콘솔 뒤에 있는 원본의 구조와 정책.</p></div><div class="archive-ia reveal"><a href="./assets/information-architecture-original.webp" target="_blank" rel="noopener"><img src="./assets/information-architecture-original.webp" width="1367" height="411" loading="lazy" alt="2019 포트폴리오의 야놀자 액티비티 플랫폼 정보구조 원본"><span>INFORMATION ARCHITECTURE <b>원본 크게 보기 ↗</b></span></a></div><div class="archive-pair"><a class="reveal" href="./assets/seller-flow-original.webp" target="_blank" rel="noopener"><div><img src="./assets/seller-flow-original.webp" width="1085" height="640" loading="lazy" alt="셀러 등록·상품 검수·예약·이용·정산과 예외 분기가 있는 실제 원본 플로우"></div><span>셀러 업무 플로우 <b>↗</b></span></a><a class="reveal" href="./assets/seller-policy-original.webp" target="_blank" rel="noopener"><div><img src="./assets/seller-policy-original.webp" width="1118" height="816" loading="lazy" alt="상품 등록·주문·정산의 주체와 정보 입력 정책을 정리한 실제 기획서"></div><span>사용자 · 정보 정책 기획서 <b>↗</b></span></a></div></section>
+
+  <section class="closing section-pad"><p class="eyebrow">CONNECT YOUR NEXT OPERATION.</p><h2>복잡한 운영을,<br>명료한 제품으로.</h2><a href="/?inquiry=1" class="closing-cta">비슷한 프로젝트 이야기하기 <span>↗</span></a><div class="closing-note"><p>기획에서 서비스 실행까지<br>야놀자 레저 플랫폼 내 기획·UX/UI(YAP·GP) 및 플랫폼·주문 개발</p><p>실제 자료: 2019 포트폴리오·YAP 보관 기획 및 UI 산출물<br>네트워크 아트 · 콘솔 · 도식 · 데이터 표현: 사례 소개용 재구성</p></div></section>
+</main>
+<footer class="case-footer"><a href="/">가장들</a><span>STRATEGY / DESIGN / ENGINEERING</span><a href="#top">맨 위로 ↑</a></footer>
+<script type="module" src="./case.js"></script>
+<script type="module" src="../team-contributions.js"></script>
+</body></html>

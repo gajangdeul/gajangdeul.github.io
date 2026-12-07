@@ -1,0 +1,96 @@
+/* Approved path artwork, with its empty export margins trimmed by the viewport.
+   The source SVG and canvas always share the original aspect ratio. */
+[data-brand-logo]{--brand-neon:#18ff4e}
+[data-brand-logo] .brand-mark{display:block;position:relative;width:100%;aspect-ratio:2514.464 / 708.923;margin:0!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:normal!important}
+[data-brand-logo] .brand-logo-stage{display:block;position:absolute;inset:0;width:100%;height:100%;margin:0!important;padding:0!important;background:transparent;overflow:visible;pointer-events:none;font-size:0!important;line-height:0!important;letter-spacing:normal!important}
+[data-brand-logo] .brand-logo-stage>.logo-surface{display:block;position:absolute;left:-3.65883%;top:-12.97743%;width:107.31766%;height:125.95486%;margin:0!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:normal!important;overflow:visible;background:transparent}
+[data-brand-logo] .logo-surface>svg,[data-brand-logo] .logo-surface>canvas{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0!important;padding:0!important;border:0;overflow:visible;pointer-events:none;background:transparent}
+[data-brand-logo] .logo-surface>[hidden]{display:none!important}
+[data-brand-logo] .brand-logo-fallback{display:block;margin:0!important;padding:0!important;font:900 50px/.95 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif!important;letter-spacing:-.055em!important;color:var(--brand-neon)!important}
+#stage .masthead a.wordmark#hud-home[data-brand-logo]{display:block!important;width:clamp(280px,24vw,340px)!important;height:auto!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:normal!important;color:var(--brand-neon)!important;white-space:normal!important;text-shadow:none!important;pointer-events:auto;text-decoration:none}
+#stage .masthead .brand-lines,#stage .masthead .brand-lines>span{color:#18ff4e!important}
+#stage .masthead .brand-lines{margin-top:18px!important}
+#stage #runtime-stats.runtime-stats,#stage #runtime-stats.runtime-stats>span{color:#18ff4e!important}
+#stage.about-view .masthead a.wordmark#hud-home[data-brand-logo],#stage.works-view .masthead a.wordmark#hud-home[data-brand-logo]{width:250px!important}
+/* The paper portfolio hub gives the neon mark a small dark identity surface. */
+.page-header .brand[data-brand-logo]{display:block;flex:0 0 auto;width:218px;padding:13px 15px 12px;border:1px solid #18ff4e1e;border-radius:9px;background:#080e0a;color:#18ff4e;text-shadow:none;font-size:0;line-height:0;letter-spacing:normal}
+.page-header .brand[data-brand-logo] .brand-caption{display:block;margin-top:11px;padding:0;font-size:8px;line-height:1.6;letter-spacing:.09em;font-weight:500;color:#83ab8e;white-space:nowrap}
+@media(max-width:680px) and (orientation:portrait){
+ #stage .masthead a.wordmark#hud-home[data-brand-logo]{width:clamp(176px,51.5vw,208px)!important}
+ #stage.about-view .masthead a.wordmark#hud-home[data-brand-logo],#stage.works-view .masthead a.wordmark#hud-home[data-brand-logo]{width:176px!important}
+ #stage .masthead .brand-lines{margin-top:12px!important}
+ [data-brand-logo] .brand-logo-fallback{font-size:37px!important}
+}
+@media(max-width:680px) and (orientation:portrait) and (max-height:650px){
+ #stage .masthead a.wordmark#hud-home[data-brand-logo]{width:170px!important}
+ #stage .masthead .brand-lines{margin-top:5px!important}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #stage .masthead a.wordmark#hud-home[data-brand-logo],#stage.about-view .masthead a.wordmark#hud-home[data-brand-logo],#stage.works-view .masthead a.wordmark#hud-home[data-brand-logo]{width:128px!important}
+}
+@media(orientation:landscape) and (max-height:600px) and (max-width:520px){
+ #stage .masthead a.wordmark#hud-home[data-brand-logo],#stage.about-view .masthead a.wordmark#hud-home[data-brand-logo],#stage.works-view .masthead a.wordmark#hud-home[data-brand-logo]{width:115px!important}
+}
+@media(max-width:560px){
+ .page-header:has(.brand[data-brand-logo]){align-items:center;gap:16px}
+ .page-header .brand[data-brand-logo]{width:162px;padding:11px 12px 10px;border-radius:8px}
+ .page-header .brand[data-brand-logo] .brand-caption{font-size:7px;line-height:1.6;letter-spacing:.025em;margin-top:9px}
+ .page-header:has(.brand[data-brand-logo]) nav{display:flex;flex-direction:column;align-items:flex-end;gap:5px;font-size:10px}
+ .page-header:has(.brand[data-brand-logo]) nav a{padding-block:5px}
+}
+@media(prefers-reduced-motion:reduce){[data-brand-logo] *{animation:none!important;transition:none!important}}
+/* Header alignment uses the actual trimmed artwork height, not a font baseline. */
+#stage{--brand-header-width:clamp(280px,24vw,340px);--brand-header-center:calc(var(--top) + var(--brand-header-width)*.1409686);--brand-optical-offset:-8px}
+#stage.about-view,#stage.works-view{--brand-header-width:250px}
+#stage .masthead a.wordmark#hud-home[data-brand-logo],#stage.about-view .masthead a.wordmark#hud-home[data-brand-logo],#stage.works-view .masthead a.wordmark#hud-home[data-brand-logo]{width:var(--brand-header-width)!important;transform:translateX(var(--brand-optical-offset))}
+#stage #runtime-stats.runtime-stats{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-end;column-gap:12px;row-gap:6px;width:230px;max-width:calc(100% - 32px);font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1;letter-spacing:.15px}
+#stage #runtime-stats.runtime-stats>span{display:block;flex:0 0 auto;white-space:nowrap;text-align:left}
+#stage #runtime-stats [data-stat-engine]{min-width:8ch}
+#stage #runtime-stats [data-stat-fps]{min-width:7ch}
+#stage #runtime-stats [data-stat-frame]{min-width:12.5ch}
+#stage #runtime-stats [data-stat-members]{min-width:8ch}
+@media(min-width:1000px){
+ #stage .primary-nav{top:var(--brand-header-center);left:50%;right:auto;transform:translate(-50%,-50%)}
+ #stage #runtime-stats.runtime-stats{top:var(--brand-header-center);right:var(--edge);transform:translateY(-50%)}
+}
+@media(min-width:681px) and (max-width:999px) and (min-height:601px){
+ #stage,#stage.about-view,#stage.works-view{--brand-header-width:220px}
+ #stage .primary-nav{top:var(--brand-header-center);left:calc(var(--edge) + var(--brand-header-width) + 24px);right:auto;transform:translateY(-50%);--menu-width:76px;column-gap:2px}
+ #stage #runtime-stats.runtime-stats{top:var(--brand-header-center);right:var(--edge);transform:translateY(-50%);width:clamp(88px,calc(100vw - var(--edge)*2 - 220px - 232px - 48px),230px);column-gap:10px}
+}
+@media(max-width:680px) and (orientation:portrait){
+ #stage{--brand-header-width:clamp(176px,51.5vw,208px)}
+ #stage.about-view,#stage.works-view{--brand-header-width:176px}
+ #stage #runtime-stats.runtime-stats{top:var(--brand-header-center);right:var(--mobile-header-right,18px);transform:translateY(-50%);width:calc(100% - var(--mobile-header-left,18px) - var(--brand-header-width) - var(--mobile-header-right,18px) - 16px);max-width:230px;column-gap:9px;row-gap:5px;justify-content:flex-end}
+ /* Header space follows the viewport even when it is resized with a mouse.
+    The touch header keeps its own shared menu/inquiry row. */
+ #stage:not([data-touch-controls=true]) .primary-nav{top:calc(var(--top) + 122px);left:18px;right:auto;transform:none}
+ #stage.works-view:not([data-touch-controls=true]) .primary-nav,#stage.about-view:not([data-touch-controls=true]) .primary-nav{top:calc(var(--top) + 60px)}
+}
+@media(max-width:350px) and (orientation:portrait){#stage{--brand-optical-offset:-6px}}
+@media(max-width:680px) and (orientation:portrait) and (max-height:650px){
+ #stage,#stage.about-view,#stage.works-view{--brand-header-width:170px}
+ #stage:not([data-touch-controls=true]) .primary-nav{top:calc(var(--top) + 104px)}
+ #stage.works-view:not([data-touch-controls=true]) .primary-nav,#stage.about-view:not([data-touch-controls=true]) .primary-nav{top:calc(var(--top) + 54px)}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #stage,#stage.about-view,#stage.works-view{--brand-header-width:128px}
+ #stage #runtime-stats.runtime-stats{width:230px;top:calc(var(--mobile-header-row-top,12px) + 42px);right:var(--mobile-header-right,24px);transform:none;column-gap:10px;row-gap:5px}
+}
+@media(orientation:landscape) and (max-height:600px) and (max-width:520px){
+ #stage,#stage.about-view,#stage.works-view{--brand-header-width:115px}
+ #stage #runtime-stats.runtime-stats{width:195px}
+}
+/* A short, fine-pointer window needs the same two header rows as a phone.
+   Leave the centered desktop header and the existing touch inquiry slots intact. */
+@media(orientation:landscape) and (max-height:600px) and (max-width:999px){
+ #stage:not([data-touch-controls=true]){--mobile-header-left:max(24px,calc(env(safe-area-inset-left,0px) + 12px));--mobile-header-right:max(24px,calc(env(safe-area-inset-right,0px) + 12px));--mobile-header-nav-left:calc(var(--mobile-header-left) + 152px);--mobile-header-row-top:max(12px,env(safe-area-inset-top,0px))}
+ #stage:not([data-touch-controls=true]) .masthead{top:calc(var(--mobile-header-row-top) + 4px);left:var(--mobile-header-left);right:var(--mobile-header-right)}
+ #stage:not([data-touch-controls=true]) .brand-lines{display:none}
+ #stage:not([data-touch-controls=true]) .primary-nav{top:var(--mobile-header-row-top);left:var(--mobile-header-nav-left);right:auto;width:min(300px,calc(100% - var(--mobile-header-nav-left) - var(--mobile-header-right)));height:30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:2px;transform:none}
+ #stage:not([data-touch-controls=true]) .primary-nav .hud-menu{width:100%;min-width:0;max-width:100%;height:30px;min-height:30px;flex:none;padding:7px 0;font-size:11px;line-height:16px}
+}
+@media(orientation:landscape) and (max-height:600px) and (max-width:520px){
+ #stage:not([data-touch-controls=true]){--mobile-header-left:max(16px,calc(env(safe-area-inset-left,0px) + 8px));--mobile-header-right:max(16px,calc(env(safe-area-inset-right,0px) + 8px));--mobile-header-nav-left:calc(var(--mobile-header-left) + 132px)}
+ #stage:not([data-touch-controls=true]) .primary-nav .hud-menu{font-size:10px}
+}

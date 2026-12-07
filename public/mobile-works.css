@@ -1,0 +1,70 @@
+/* Anchor touch navigation to the actual screen, including its gentle orbit. */
+.work-swipe-surface{display:none}
+#stage[data-touch-controls=true].works-view .work-swipe-surface{
+  display:block;position:absolute;z-index:0;
+  left:var(--work-screen-left,0px);top:var(--work-screen-top,30%);
+  width:var(--work-screen-width,100%);height:var(--work-screen-height,30%);
+  pointer-events:auto;touch-action:pan-y;user-select:none;-webkit-user-select:none;
+  -webkit-touch-callout:none;background:transparent;
+}
+#stage[data-work-media-error]:not([data-work-media-error=""]) .work-swipe-surface{pointer-events:none}
+#stage[data-touch-controls=true].works-view .work-heading{
+  top:calc(var(--work-screen-bottom,58%) + 12px);bottom:auto;
+  left:var(--edge);right:auto;width:max-content;max-width:none;height:40px;z-index:2;
+}
+#stage[data-touch-controls=true].works-view .work-heading h1,
+#stage[data-touch-controls=true].works-view .work-heading .work-eyebrow{
+  position:absolute;width:1px;height:1px;padding:0;margin:0;overflow:hidden;
+  clip-path:inset(50%);white-space:nowrap;
+}
+#stage[data-touch-controls=true].works-view .work-actions{margin:0;gap:8px}
+#stage[data-touch-controls=true].works-view .work-actions button,
+#stage[data-touch-controls=true].works-view .work-actions a{
+  width:84px;min-width:84px;height:40px;min-height:40px;padding:8px 12px;font-size:11px;
+}
+#stage[data-touch-controls=true].works-view .work-navigation{
+  inset:0;height:auto;pointer-events:none;
+}
+#stage[data-touch-controls=true].works-view .work-arrows{
+  top:calc(var(--work-screen-bottom,58%) + 12px);bottom:auto;
+  left:auto;right:var(--edge);height:40px;gap:7px;z-index:2;
+}
+#stage[data-touch-controls=true].works-view .work-arrows button{width:40px;height:40px;font-size:21px}
+#stage[data-touch-controls=true].works-view .work-arrows>span{display:none}
+#stage[data-touch-controls=true].works-view .work-selection{
+  left:50%;right:auto;bottom:max(18px,calc(env(safe-area-inset-bottom,0px) + 12px));
+  transform:translateX(-50%);max-width:calc(100% - var(--edge)*2);width:max-content;z-index:2;
+}
+#stage[data-touch-controls=true].works-view .work-information{z-index:3}
+#stage[data-touch-controls=true].works-view .work-load-status{z-index:2}
+#stage[data-touch-controls=true].works-view .music-toggle{
+  top:calc(var(--top) + 60px);bottom:auto;left:auto;
+  right:var(--mobile-header-right,var(--edge));transform:none;
+  width:36px;height:36px;min-width:36px;padding:0;gap:0;
+}
+#stage[data-touch-controls=true].works-view .music-toggle>span:last-child{display:none}
+@media(orientation:portrait) and (max-height:650px){
+  #stage[data-touch-controls=true].works-view .music-toggle{top:calc(var(--top) + 54px)}
+  #stage[data-touch-controls=true].works-view .work-heading,
+  #stage[data-touch-controls=true].works-view .work-arrows{top:calc(var(--work-screen-bottom,58%) + 8px);height:36px}
+  #stage[data-touch-controls=true].works-view .work-actions button,
+  #stage[data-touch-controls=true].works-view .work-actions a{height:36px;min-height:36px}
+  #stage[data-touch-controls=true].works-view .work-arrows button{height:36px;width:36px}
+}
+@media(orientation:landscape) and (max-height:600px){
+  #stage[data-touch-controls=true].works-view .work-heading,
+  #stage[data-touch-controls=true].works-view .work-arrows{top:calc(var(--work-screen-bottom,58%) + 9px);height:34px}
+  #stage[data-touch-controls=true].works-view .work-actions button,
+  #stage[data-touch-controls=true].works-view .work-actions a{height:34px;min-height:34px;width:78px;min-width:78px}
+  #stage[data-touch-controls=true].works-view .work-arrows button{height:34px;width:34px}
+  #stage[data-touch-controls=true].works-view .music-toggle{top:108px}
+  #stage[data-touch-controls=true].works-view .work-selection{left:var(--edge);right:auto;transform:none;bottom:12px;max-width:28%;align-items:flex-start}
+  #stage[data-touch-controls=true].works-view .work-current{text-align:left}
+  #stage[data-touch-controls=true].works-view .work-dots{justify-content:flex-start}
+}
+/* A full career collection uses the same bounded rail on every screen size. */
+.work-dots{width:min(350px,34vw);gap:4px}
+.work-dots button{flex:1;min-width:0;width:auto!important;max-width:29px}
+#stage[data-touch-controls=true].works-view .work-dots{width:min(350px,calc(100vw - var(--edge)*2));gap:4px}
+@media(max-width:680px){.work-dots{width:min(300px,43vw);gap:3px}}
+@media(orientation:landscape) and (max-height:600px){#stage[data-touch-controls=true].works-view .work-dots{width:min(270px,28vw);gap:3px}}

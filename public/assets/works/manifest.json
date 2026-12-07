@@ -1,0 +1,246 @@
+{
+  "items": [
+    {
+      "id": "ebs-modernization",
+      "title": "EBS JDK 현대화",
+      "company": "한국교육방송공사(EBS)",
+      "subtitle": "JDK MODERNIZATION / AGENT WORKSPACE",
+      "description": "JDK 8에서 21로. 개발팀이 같은 절차로 전환하고, 같은 기준으로 검증하는 AI 작업 환경.",
+      "period": "2026.8.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/ebs-modernization/index.html?cover=1",
+      "visitURL": "/portfolio/ebs-modernization/index.html",
+      "url": "/portfolio/ebs-modernization/index.html?cover=1",
+      "coverTypography": true,
+      "contributors": [
+        "LEO"
+      ]
+    },
+    {
+      "id": "on-vacation",
+      "title": "ON VACATION 결제 시스템",
+      "company": "ON VACATION",
+      "subtitle": "PAYMENT SYSTEM / AI-ASSISTED DEVELOPMENT",
+      "description": "결제 시스템 설계·개발 외주",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/on-vacation/index.html?cover=1",
+      "visitURL": "/portfolio/on-vacation/index.html",
+      "url": "/portfolio/on-vacation/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2025.9.",
+      "contributors": [
+        "JUDE"
+      ]
+    },
+    {
+      "id": "glossign-migration",
+      "title": "글로싸인 API 전환",
+      "company": "비즈니스온커뮤니케이션",
+      "subtitle": "DJANGO → JAVA / CONTRACT & VERIFICATION",
+      "description": "실제 호출 기반 명세 복원과 API 전환 자동화, 5단계 검증·팀 교육.",
+      "period": "2025.7.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/glossign-migration/index.html?cover=1",
+      "visitURL": "/portfolio/glossign-migration/index.html",
+      "url": "/portfolio/glossign-migration/index.html?cover=1",
+      "coverTypography": true,
+      "contributors": [
+        "LEO"
+      ]
+    },
+    {
+      "id": "fashion-crawling",
+      "title": "국내 패션쇼핑몰 크롤링",
+      "company": "",
+      "subtitle": "FASHION COMMERCE / DATA ENGINEERING",
+      "description": "다수 패션쇼핑몰의 대량·주기적 크롤링과 신규 사이트 등록을 위한 수집 시스템. AWS 기반 페이지 분할 실행, 상품 정보 수집, 오류 피드백을 연결한 설계·개발·운영 사례.",
+      "period": "2020.12.",
+      "contributors": [
+        "LEO"
+      ],
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/fashion-crawling/index.html?cover=1",
+      "visitURL": "/portfolio/fashion-crawling/index.html",
+      "url": "/portfolio/fashion-crawling/index.html?cover=1",
+      "coverTypography": true
+    },
+    {
+      "id": "shoppable",
+      "title": "쇼퍼블",
+      "company": "포그티브",
+      "subtitle": "FASHION DISCOVERY / PRODUCT, ML & ENGINEERING",
+      "description": "패션 이미지 탐색을 연결한 B2C 서비스. 제품·UX/UI·ML 모델 구현·학습·튜닝·엔진 PM과 백엔드·검색 API·클라우드 운영까지 함께 정리한 사례.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/shoppable/index.html?cover=1",
+      "visitURL": "/portfolio/shoppable/index.html",
+      "url": "/portfolio/shoppable/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2020.7.",
+      "contributors": [
+        "JUDE",
+        "LEO",
+        "JAY"
+      ]
+    },
+    {
+      "id": "zigzag",
+      "title": "지그재그",
+      "company": "카카오스타일",
+      "subtitle": "COMMERCE / FULFILLMENT PLANNING",
+      "description": "부분 취소·반품·교환·정산의 정책과 예외를 실제 운영 흐름으로 연결한 풀필먼트 기획.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/zigzag/index.html?cover=1",
+      "visitURL": "/portfolio/zigzag/index.html",
+      "url": "/portfolio/zigzag/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2019.6.",
+      "contributors": [
+        "JAY"
+      ]
+    },
+    {
+      "id": "snapper",
+      "title": "스냅퍼 서비스 재구축",
+      "company": "몬스터컴퍼니 · 스냅퍼",
+      "subtitle": "SNAAAPER / PLATFORM REBUILD",
+      "description": "PC 웹호스팅에서 모바일 AWS를 거쳐, 전체 반응형 서비스로. 포토그래퍼와 사용자를 잇는 플랫폼의 단계적 재구축.",
+      "period": "2016.7.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/snapper/index.html?cover=1",
+      "visitURL": "/portfolio/snapper/index.html",
+      "url": "/portfolio/snapper/index.html?cover=1",
+      "coverTypography": true,
+      "contributors": [
+        "LEO"
+      ]
+    },
+    {
+      "id": "yanolja-b2b",
+      "title": "야놀자 B2B",
+      "company": "야놀자",
+      "projectName": "해외 액티비티 B2B",
+      "subtitle": "GLOBAL ACTIVITIES / PLATFORM & OPERATIONS",
+      "description": "해외 액티비티 상품·예약·정산의 기획·UX/UI와 레저 플랫폼 주문·리뉴얼 개발을 작업 영역별로 연결한 사례.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/yanolja-b2b/index.html?cover=1",
+      "visitURL": "/portfolio/yanolja-b2b/index.html",
+      "url": "/portfolio/yanolja-b2b/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2016.1.",
+      "contributors": [
+        "JUDE",
+        "JAY"
+      ]
+    },
+    {
+      "id": "gajago",
+      "title": "가자고",
+      "company": "야놀자",
+      "subtitle": "TRAVEL COMMERCE / PRODUCT & UXUI",
+      "description": "액티비티·숙박·항공·렌터카의 탐색부터 예약 날짜 확인까지 연결한 국내 여행 커머스 기획·UX/UI 디자인.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/gajago/index.html?cover=1",
+      "visitURL": "/portfolio/gajago/index.html",
+      "url": "/portfolio/gajago/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2016.1.",
+      "contributors": [
+        "JAY"
+      ]
+    },
+    {
+      "id": "gs-home-shopping",
+      "title": "GS홈쇼핑 차세대 EC 플랫폼",
+      "company": "아이티와이즈컨설팅 · GS홈쇼핑",
+      "subtitle": "GS HOME SHOPPING / COMMERCE FOUNDATION",
+      "description": "서로 다른 서비스 요구를 공통 기반으로. 도메인 프레임워크, REST API 통합 인증과 개발팀의 적용을 연결한 플랫폼 개발.",
+      "period": "2013.5.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/gs-home-shopping/index.html?cover=1",
+      "visitURL": "/portfolio/gs-home-shopping/index.html",
+      "url": "/portfolio/gs-home-shopping/index.html?cover=1",
+      "coverTypography": true,
+      "contributors": [
+        "LEO"
+      ]
+    },
+    {
+      "id": "able-operations",
+      "title": "에이블커피그룹 사내 업무 시스템",
+      "company": "에이블커피그룹",
+      "subtitle": "ABLE COFFEE GROUP / INTERNAL OPERATIONS",
+      "description": "사내 업무 시스템 구축",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/able-operations/index.html?cover=1",
+      "visitURL": "/portfolio/able-operations/index.html",
+      "url": "/portfolio/able-operations/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2012.2.",
+      "contributors": [
+        "JUDE"
+      ]
+    },
+    {
+      "id": "sk-platforms",
+      "title": "SK 모바일 서비스 개발·운영",
+      "company": "SK엠앤서비스",
+      "subtitle": "SK / CONNECTED MOBILE SERVICES",
+      "description": "기프티콘과 설문, 차량 제어와 프린터 앱, 카드 연계와 로그 분석. 서로 다른 일상의 접점을 개발과 운영으로 연결.",
+      "period": "2008.5.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/sk-platforms/index.html?cover=1",
+      "visitURL": "/portfolio/sk-platforms/index.html",
+      "url": "/portfolio/sk-platforms/index.html?cover=1",
+      "coverTypography": true,
+      "contributors": [
+        "LEO"
+      ]
+    },
+    {
+      "id": "naver-media",
+      "title": "네이버 미디어",
+      "company": "NHN",
+      "subtitle": "SPORTS / REAL-TIME MEDIA / NEWS & COMMENTS",
+      "description": "네이버 스포츠, 월드컵·올림픽 실시간 중계와 뉴스·댓글 개발.",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/naver-media/index.html?cover=1",
+      "visitURL": "/portfolio/naver-media/index.html",
+      "url": "/portfolio/naver-media/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2005.3.",
+      "contributors": [
+        "JUDE"
+      ]
+    },
+    {
+      "id": "ndl-edms",
+      "title": "엔디엘 전자문서관리",
+      "company": "엔디엘",
+      "subtitle": "NDL / ELECTRONIC DOCUMENT MANAGEMENT",
+      "description": "전자문서관리시스템(EDMS) 개발",
+      "type": "iframe",
+      "kind": "iframe",
+      "pageURL": "/portfolio/ndl-edms/index.html?cover=1",
+      "visitURL": "/portfolio/ndl-edms/index.html",
+      "url": "/portfolio/ndl-edms/index.html?cover=1",
+      "coverTypography": true,
+      "period": "2004.1.",
+      "contributors": [
+        "JUDE"
+      ]
+    }
+  ]
+}

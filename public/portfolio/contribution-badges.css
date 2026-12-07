@@ -1,0 +1,6 @@
+/* The badges describe the contributor's work, independently of project scope. */
+.hero .contribution-badges{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:23px;max-width:100%;color:inherit}
+.hero .contribution-badges>span{display:inline-flex;align-items:center;justify-content:center;min-height:27px;padding:6px 11px;border:1px solid currentColor;border-radius:999px;background:color-mix(in srgb,currentColor 5%,transparent);font-size:10px;line-height:1.25;font-weight:550;letter-spacing:-.1px;white-space:nowrap}
+.cover .hero .contribution-badges{gap:clamp(4px,.6vw,9px);margin-top:clamp(11px,2.5vh,25px)}
+.cover .hero .contribution-badges>span{min-height:0;font-size:clamp(7px,min(.9vw,1.6vh),14px);padding:clamp(4px,.7vh,7px) clamp(7px,.85vw,13px)}
+@media(max-width:760px){.hero .contribution-badges{gap:6px;margin-top:20px}.hero .contribution-badges>span{font-size:10px;padding:6px 10px;min-height:27px}}

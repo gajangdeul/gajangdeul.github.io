@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#bda3ff"><title>가장들 — Explore our world</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23141120'/%3E%3Ctext x='7' y='30' font-size='30' fill='%23bda3ff'%3EY%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/mobile-header.css">
+<link rel="stylesheet" href="/mobile-works.css">
+<link rel="stylesheet" href="/scene-navigation.css">
+<link rel="stylesheet" href="/inquiry-ux.css">
+<link rel="stylesheet" href="/portfolio-overlay.css">
+<link rel="stylesheet" href="/works-layout.css">
+<link rel="stylesheet" href="/brand-logo.css">
+<link rel="stylesheet" href="/loading-intro.css">
+<script defer src="/boot.js"></script>
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.js","three/addons/":"/vendor/three/examples/jsm/"}}</script>
+</head><body>
+<main id="stage" aria-label="가장들 인터랙티브 포트폴리오" data-ready="false">
+<div id="viewport"></div>
+<audio id="city-music" preload="auto" autoplay loop></audio>
+<button id="music-toggle" class="music-toggle" type="button" aria-label="BGM 끄기" aria-pressed="true" aria-describedby="music-status"><span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span><span>BGM</span></button>
+<p id="music-status" class="sr-only" role="status" aria-live="polite"></p>
+<button class="inquiry-launch" data-inquiry-open type="button">프로젝트 문의 <span aria-hidden="true">↗</span></button>
+<aside id="runtime-stats" class="runtime-stats" aria-label="실시간 렌더링 상태"><span data-stat-engine>ENGINE —</span><span data-stat-fps>FPS —</span><span data-stat-frame>FRAME 0</span><span data-stat-members>TEAM 0/4</span></aside>
+<header class="masthead"><div><a class="wordmark" id="hud-home" href="#explore" data-brand-logo data-brand-motion="loop" aria-label="가장들 — 광장으로 돌아가기"><span class="brand-mark" data-brand-mark><span class="brand-logo-fallback" aria-hidden="true">가장들</span></span></a><p class="brand-lines">PRODUCT STRATEGY.<br>DESIGN &amp; ENGINEERING.<br><span>기획·디자인·개발을 하나로.</span></p></div><p class="location-tag">INDEPENDENT PRODUCT TEAM<br>SEOUL, KOREA</p></header>
+<nav class="primary-nav" aria-label="주 메뉴"><button id="hud-explore" class="hud-menu is-active" data-hud-view="explore" aria-pressed="true" type="button">EXPLORE</button><button class="hud-menu" data-hud-view="works" aria-pressed="false" aria-controls="works-content" type="button">WORKS</button><button class="hud-menu" data-hud-view="about" aria-pressed="false" aria-controls="about-content" type="button">ABOUT</button></nav>
+<button id="scene-return" class="scene-return" type="button" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m5-5-5 5 5 5"/></svg><span>광장으로 돌아가기</span></button>
+<aside class="control-guide" aria-label="캐릭터 조작 방법">
+<div class="move-guide"><div class="direction-keys" aria-hidden="true"><kbd class="key-up" data-control-keys="KeyW ArrowUp">↑</kbd><kbd class="key-left" data-control-keys="KeyA ArrowLeft">←</kbd><kbd class="key-down" data-control-keys="KeyS ArrowDown">↓</kbd><kbd class="key-right" data-control-keys="KeyD ArrowRight">→</kbd></div><div class="control-description"><strong>CONTROL</strong><small>WASD / 방향키</small><p>방향키로 달리기<br><small>RUN WITH WASD OR ARROW KEYS</small></p></div></div>
+<div class="action-guide"><kbd class="wide-key" data-control-keys="Space">SPACE</kbd><span>JUMP</span></div><p class="pointer-guide">드래그로 둘러보기<br>바닥을 두 번 눌러 이동<br>가까운 전광판은 E / Enter로 열기</p>
+</aside>
+<div class="mobile-controls" role="group" aria-label="터치 조작">
+  <div id="mobile-joystick" class="mobile-joystick" data-radius="50" role="group" aria-label="이동 조이스틱" tabindex="0"><div id="mobile-stick" class="mobile-stick" aria-hidden="true"></div></div>
+  <button id="mobile-jump" class="mobile-jump" type="button" aria-label="점프" aria-pressed="false"><svg viewBox="0 0 30 30" width="30" height="30" fill="none" aria-hidden="true"><path d="M15 25V5M6 14l9-9 9 9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+<nav class="team-switch" aria-label="네 사람의 편대"><span class="tool-label">OUR TEAM</span><span data-member="ji-jungyeop">JUDE</span><span data-member="jin-kwangyong" class="formation-front">LEO</span><span data-member="sim-jaeyoon">JAY</span><span data-member="kim-sungjin">SEAN</span></nav>
+<div id="nearby-destination" class="nearby-destination" hidden><p id="nearby-caption">가까운 전광판</p><button id="nearby-open" type="button"><strong id="nearby-label"></strong><span id="nearby-action"></span><kbd aria-hidden="true">E / ↵</kbd></button></div>
+<footer class="scene-footer"><div><p class="footer-korean">아이디어를 서비스로,<br>복잡한 문제를 단순하게.</p><p class="footer-english">WE BUILD PRODUCTS.<br>WE SOLVE COMPLEXITY.</p><small class="footer-company">가장들</small></div><p class="footer-note">가장들<br>STRATEGY · DESIGN · ENGINEERING</p></footer>
+<section id="works-content" class="works-gallery" aria-labelledby="works-title" hidden>
+  <div id="work-swipe-surface" class="work-swipe-surface" aria-hidden="true"></div>
+  <div class="work-heading"><p class="work-eyebrow" id="work-subtitle">WEBGL &amp; MOTION EXPERIENCES</p><h1 id="works-title">WORKS</h1><div class="work-actions"><button id="work-info-toggle" type="button" aria-expanded="false" aria-controls="work-info" disabled><b class="work-action-label">INFOS</b><span aria-hidden="true">+</span></button><a id="work-visit" aria-haspopup="dialog" aria-controls="portfolio-detail-dialog" aria-label="포트폴리오 상세 보기" hidden><b class="work-action-label">VISIT</b><span aria-hidden="true">↗</span></a></div></div>
+  <section id="work-info" class="work-information" aria-labelledby="work-info-title" hidden><div class="work-info-top"><span>INFORMATION</span><button id="work-info-close" type="button" aria-label="작품 정보 닫기">×</button></div><h2 id="work-info-title"></h2><p id="works-description"></p></section>
+  <div class="work-navigation"><div class="work-arrows"><button id="work-prev" type="button" aria-label="이전 작품" disabled><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12H4m5-5-5 5 5 5"/></svg></button><button id="work-next" type="button" aria-label="다음 작품" disabled><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16m-5-5 5 5-5 5"/></svg></button><span id="work-counter">00 / 00</span></div><div class="work-selection"><p id="work-current" class="work-current" role="status" aria-live="polite">LOADING VISUALS</p><div id="work-dots" class="work-dots" role="group" aria-label="작품 선택"></div></div></div>
+  <div id="work-load-status" class="work-load-status" role="status"><p id="work-load-message">모션 작업을 불러오는 중…</p><button id="work-retry" type="button" hidden>다시 불러오기</button></div>
+</section>
+<section id="about-content" class="about-editorial" aria-labelledby="about-title" tabindex="-1" hidden>
+  <div class="about-inner about-team-layout">
+    <header class="about-team-heading"><p class="about-section-label">ABOUT / 가장들</p><h1 id="about-title">복잡한 문제를 풀어온 전문가들.</h1><div id="about-description"><p>서비스 기획부터 아키텍처, AI, 앱 개발까지.<br class="desktop-break">다양한 현장에서 쌓은 경험으로 설계하고, 출시와 운영까지 책임집니다.</p><p lang="en">Product strategy, design, backend, AI and mobile. One connected team.</p></div></header>
+    <div id="about-character-space" class="about-character-space" aria-hidden="true"><i>스크롤하여 팀 소개 보기 ↓</i></div>
+    <div class="about-reading-surface">
+    <section class="about-team-grid" aria-label="팀 프로필">
+      <article class="about-profile-column" id="about-profile-ji" aria-labelledby="about-ji-name">
+        <header class="about-member-heading"><span>01 / TECH LEAD</span><h2 id="about-ji-name">JUDE</h2><p>테크리더 · 개발</p></header>
+        <p class="about-member-intro">대규모 트래픽부터 주문·예약·결제까지.<br>핵심 업무 시스템 설계·개발 및 기술 리드.</p>
+        <dl class="about-core-career"><div><dt>네이버 · 스포츠 TL</dt><dd>월드컵·올림픽의 대규모 트래픽과 실시간 중계. 뉴스·댓글 개발.</dd></div><div><dt>야놀자 · CTO 직속</dt><dd>해외 레저 B2B 주문 시스템 구축, 국내 레저 B2B·B2C decoupling 리뉴얼 리드.</dd></div><div><dt>팀쇼퍼블 · CTO</dt><dd>백엔드 전체 개발과 딥러닝 유사 상품 검색·클러스터링·속성 추출 엔진 리드.</dd></div></dl>
+        <p class="about-member-note">시스템 설계 · 백엔드 개발 · 기술 리드<br>대규모 트래픽 및 주문·예약·결제 시스템</p>
+        <details class="member-profile" id="profile-ji-jungyeop" data-profile-name="JUDE" aria-label="JUDE 상세 이력"><summary><span>상세 이력 보기</span><span class="member-expand">PROFILE <i aria-hidden="true"></i></span></summary><div class="member-detail">
+          <p class="member-overview">2004년부터 대규모 서비스와 업무 시스템 개발</p>
+          <h3>핵심 역량</h3>
+          <ul class="member-facts"><li><strong>시스템 설계·개발:</strong> 주문·예약·재고·결제 등 핵심 업무 시스템 구축</li><li><strong>기술 리드:</strong> 대규모 트래픽·실시간 중계 및 백엔드 전체 개발</li><li><strong>레거시 전환:</strong> 운영 중인 시스템 decoupling 리뉴얼 리드</li></ul>
+          <h3>경력사항</h3>
+          <dl class="member-career">
+            <div><dt>야놀자 · CTO 직속 <span>2018.06 - 2021.11</span></dt><dd><ul class="member-duties"><li>해외 레저 B2B 시스템 신규 구축 및 주문 시스템 리드</li><li>국내 레저 B2B·B2C 시스템 decoupling 리뉴얼 리드</li></ul></dd></div>
+            <div><dt>NHN · 네이버 <span>2005.03 - 2012.02</span></dt><dd><ul class="member-duties"><li>네이버 스포츠 TL: 월드컵·올림픽 대규모 트래픽 및 실시간 중계 담당</li><li>네이버 뉴스·댓글 개발</li></ul></dd></div>
+            <div><dt>팀쇼퍼블 · CTO <span>2022.06 - 현재</span></dt><dd><ul class="member-duties"><li>백엔드 전체 개발</li><li>딥러닝 기반 유사 상품 검색·클러스터링·속성 추출 엔진 리드</li></ul></dd></div>
+            <div><dt>ON VACATION <span>2025.09 - 현재</span></dt><dd><ul class="member-duties"><li>결제 시스템 설계·개발</li><li>개발 전 과정에 AI 코딩 도구 적용</li></ul></dd></div>
+            <div><dt>카모스튜디오 · 대표 <span>2013.01 - 2018.05</span></dt><dd><ul class="member-duties"><li>모바일 게임 3종 총괄 및 클라이언트·서버 개발</li><li>최대 30만 다운로드</li></ul></dd></div>
+            <div><dt>에이블커피그룹 · CTO <span>2012.02 - 2013.01</span></dt><dd><ul class="member-duties"><li>공간 대여·예약 관리, 재고·주문 관리 등 사내 업무 시스템 구축</li></ul></dd></div>
+          </dl>
+          <h3>학력</h3><dl class="member-career"><div><dt>KAIST <span>2007</span></dt><dd>전산학과 졸업</dd></div></dl>
+          <p class="member-technologies"><span>TECHNOLOGIES</span>Java · PHP · MySQL · Oracle · Kafka · Elasticsearch · AWS · Firebase · 딥러닝 모델 서비스 통합</p>
+        <div class="member-portfolio-links"><h3>관련 프로젝트</h3><nav aria-label="경력 프로젝트 상세"><a href="/portfolio/on-vacation/">결제 시스템 ↗</a><a href="/portfolio/shoppable/">쇼퍼블 ↗</a><a href="/portfolio/yanolja-b2b/">야놀자 ↗</a><a href="/portfolio/able-operations/">사내 업무 시스템 ↗</a><a href="/portfolio/naver-media/">네이버 미디어 ↗</a><a href="/portfolio/ndl-edms/">전자문서관리 ↗</a></nav></div></div></details>
+      </article>
+      <article class="about-profile-column" id="about-profile-jin" aria-labelledby="about-jin-name">
+        <header class="about-member-heading"><span>02 / BACKEND &amp; AI</span><h2 id="about-jin-name">LEO</h2><p>시니어 백엔드 · AI 하네스</p></header>
+        <p class="about-member-intro">AI 생성 코드의 결과 검증·통제.<br>자동화와 품질 관리를 위한 개발 체계 설계.</p>
+        <dl class="about-core-career"><div><dt>글로싸인 · API 마이그레이션</dt><dd>Python Django에서 Java 17·Spring Boot로 전환. 24MM 규모를 6MM에 수행해 공수 75% 절감.</dd></div><div><dt>EBS · JDK 현대화 AA</dt><dd>JDK 8 → 21 전환용 AI 하네스 설계·구축. 개발자 9명의 공통 절차와 검증을 지원.</dd></div><div><dt>팀쇼퍼블 · 포그티브</dt><dd>상품 이미지 3천만 개 이상을 임베딩한 Milvus 검색 API와 AWS 아키텍처 구축·운영.</dd></div></dl>
+        <p class="about-member-note">백엔드 · AI 하네스 · 시스템 현대화<br>Java · Spring Boot · Python · AWS</p>
+        <details class="member-profile" id="profile-jin-kwangyong" data-profile-name="LEO" aria-label="LEO 상세 이력"><summary><span>상세 이력 보기</span><span class="member-expand">PROFILE <i aria-hidden="true"></i></span></summary><div class="member-detail">
+          <p class="member-overview">경력 17년 8개월(2026.12 자료 기준)</p>
+          <h3>핵심 역량</h3>
+          <ul class="member-facts"><li><strong>AI 개발 체계:</strong> AI 생성 결과 검증·통제 및 TDD 자동화</li><li><strong>레거시 현대화:</strong> Python·Java API 전환 및 JDK 현대화</li><li><strong>아키텍처:</strong> EBS 애플리케이션 아키텍트(AA) 참여, 벡터 검색 API·AWS 구축·운영</li></ul>
+          <h3>경력사항</h3>
+          <dl class="member-career">
+            <div><dt>글로싸인 · 전자계약 플랫폼 API 마이그레이션 <span>2025.07 - 2026.01</span></dt><dd><ul class="member-duties"><li>Python Django 레거시 API의 Java 17·Spring Boot 전환</li><li>24MM 규모를 6MM에 수행, 공수 75% 절감</li></ul></dd></div>
+          </dl>
+          <ul class="member-facts">
+            <li>전체 API 250개 중 236개 전환, 그중 168개 직접 구현</li>
+            <li>스냅샷 2,493개로 기존·신규 응답의 JSON 동등성 검증, 통합 테스트 296건 통과</li>
+            <li>Claude Code 기반 TDD로 작업 70% 자동화, 데이터 손실·롤백 없이 마이그레이션 완료</li>
+          </ul>
+          <dl class="member-career">
+            <div><dt>EBS · JDK 현대화 / AI 하네스 설계·구축 <span>2026.08 - 진행 중</span></dt><dd><ul class="member-duties"><li>JDK 8 → 21, Spring Framework → Spring Boot 전환용 공통 작업 환경 구축</li><li>개발자 9명의 전환 절차·품질 표준화 지원</li></ul></dd></div>
+          </dl>
+          <ul class="member-facts"><li>단계 스킬 11개, 서브에이전트 6종, 훅 3종, 검증 도구 194개, 자체 검사 러너 25종 구성</li><li>단계 건너뛰기·검증 없는 완료 보고 차단 설계, 원본 봉인·마스킹 사본·읽기 차단 훅 적용</li></ul>
+          <dl class="member-career">
+            <div><dt>팀쇼퍼블 · 포그티브 <span>2021.04 - 2025.07</span></dt><dd><ul class="member-duties"><li>상품 이미지 3천만 개 이상 임베딩 및 Milvus 벡터 DB 검색 API 구축·운영</li><li>상품 정보 수집·동기화 시스템 및 AWS 아키텍처 설계·운영</li></ul></dd></div>
+          </dl>
+          <h3>기타 경력</h3>
+          <ul class="member-facts"><li>GS홈쇼핑 차세대 EC 플랫폼 백엔드 공통·아키텍처 팀 참여</li><li>SK 계열 시스템 6건 구축·운영</li><li>Claude Code 플러그인 devenv 및 기술 자료 검색 도구 knowledge-scout 공개</li></ul>
+          <p class="member-technologies"><span>TECHNOLOGIES</span>Java · Spring Boot · JPA · MyBatis · Python · AWS · Claude Code · Codex</p>
+        <div class="member-portfolio-links"><h3>관련 프로젝트</h3><nav aria-label="경력 프로젝트 상세"><a href="/portfolio/ebs-modernization/">EBS 현대화 ↗</a><a href="/portfolio/glossign-migration/">글로싸인 API 전환 ↗</a><a href="/portfolio/shoppable/">쇼퍼블 ↗</a><a href="/portfolio/fashion-crawling/">패션 데이터 수집 ↗</a><a href="/portfolio/snapper/">스냅퍼 ↗</a><a href="/portfolio/gs-home-shopping/">GS홈쇼핑 ↗</a><a href="/portfolio/sk-platforms/">SK 모바일 서비스 ↗</a></nav></div></div></details>
+      </article>
+      <article class="about-profile-column" id="about-profile-kim" aria-labelledby="about-kim-name">
+        <header class="about-member-heading"><span>03 / FLUTTER &amp; MOBILE</span><h2 id="about-kim-name">SEAN</h2><p>Flutter 개발자</p></header>
+        <p class="about-member-intro">하나의 코드로 연결하는 모바일 경험.<br>Flutter · Dart · 크로스플랫폼 앱.</p>
+        <dl class="about-core-career"><div><dt>모바일 앱</dt><dd>Flutter 기반 Android·iOS 앱 개발.</dd></div><div><dt>UI · 인터랙션</dt><dd>앱 화면 구현 및 사용자 인터랙션 개발.</dd></div><div><dt>서비스 연동</dt><dd>백엔드 API 연동 및 앱 기능 구현.</dd></div></dl>
+        <p class="about-member-note">Flutter · Dart · 크로스플랫폼<br>모바일 UI·인터랙션 및 API 연동</p>
+        <details class="member-profile" id="profile-kim-sungjin" data-profile-name="SEAN" aria-label="SEAN 담당 영역"><summary><span>담당 영역 보기</span><span class="member-expand">PROFILE <i aria-hidden="true"></i></span></summary><div class="member-detail"><h3>담당 영역 · 초안</h3><ul class="member-facts"><li>Flutter 모바일 앱 개발</li><li>디자인 시안 기반 UI·인터랙션 구현</li><li>앱과 백엔드 서비스 연동</li></ul><p class="member-note">대표 프로젝트와 경력 기간 정리 예정</p><p class="member-technologies"><span>FOCUS</span>Flutter · 모바일 앱</p></div></details>
+      </article>
+      <article class="about-profile-column" id="about-profile-sim" aria-labelledby="about-sim-name">
+        <header class="about-member-heading"><span>04 / PRODUCT STRATEGY &amp; PM</span><h2 id="about-sim-name">JAY</h2><p>PO·PM / 제품 전략·기획</p></header>
+        <p class="about-member-intro">제품 전략·우선순위 수립, 출시·개선까지 리드.<br>요구사항·일정·협업 조율, 복잡한 프로젝트 관리.</p>
+        <dl class="about-core-career"><div><dt>포그티브 · PO</dt><dd>쇼퍼블 B2C 전체 리드 및 유사 검색·클러스터링·속성 추출 엔진 프로젝트 관리. 딥러닝 모델·학습 코드 구현·학습·튜닝, 서비스 UX/UI 디자인.</dd></div><div><dt>카카오스타일 · 커머스 PM</dt><dd>지그재그 주문·배송·반품·교환·정산·리뷰 등 풀필먼트 기획.</dd></div><div><dt>야놀자 · 해외액티비티사업 PO</dt><dd>해외 액티비티 B2B 플랫폼·가자고 B2C 서비스 기획 및 UX/UI 디자인.</dd></div></dl>
+        <p class="about-member-note">제품 전략 · PO·PM · 프로젝트 관리<br>B2C 서비스 및 B2B 플랫폼 경험</p>
+        <details class="member-profile" id="profile-sim-jaeyoon" data-profile-name="JAY" aria-label="JAY 상세 이력"><summary><span>상세 이력 보기</span><span class="member-expand">PROFILE <i aria-hidden="true"></i></span></summary><div class="member-detail">
+          <h3>핵심 역량</h3>
+          <ul class="member-facts"><li><strong>B2C 서비스 리드:</strong> 쇼퍼블 서비스 전체 리드 및 UX/UI 디자인</li><li><strong>AI 프로젝트 관리·개발:</strong> 유사 검색·클러스터링·속성 추출 엔진 프로젝트 관리, 모델·학습 코드 직접 구현 및 학습·튜닝</li><li><strong>커머스 기획:</strong> 주문·배송·반품·교환·정산·리뷰 등 풀필먼트 기획</li><li><strong>서비스 기획·디자인:</strong> 액티비티 B2B·B2C 플랫폼 기획 및 UX/UI 디자인</li></ul>
+          <h3>경력사항</h3>
+          <dl class="member-career">
+            <div><dt>포그티브 · PO <span>2020.07 - 현재</span></dt><dd><ul class="member-duties"><li>B2C 서비스 「쇼퍼블」 전체 리드</li><li>프로젝트 계획·일정 관리, OKR 수립·평가, 주요 이슈 해결 지원</li><li>유사 상품 검색·클러스터링·속성 추출 엔진 프로젝트 관리</li><li>딥러닝 모델·학습 코드 직접 구현, 학습 실행·파라미터 튜닝</li><li>서비스 UX/UI 디자인</li></ul></dd></div>
+            <div><dt>카카오스타일 · 커머스 PM <span>2019.06 - 2020.07</span></dt><dd><ul class="member-duties"><li>지그재그 주문·배송·반품·교환·정산·리뷰 등 풀필먼트 기획</li><li>프로젝트 계획 수립 및 리소스 배분</li></ul></dd></div>
+            <div><dt>야놀자 · 해외액티비티사업 PO <span>2016.01 - 2019.05</span></dt><dd><ul class="member-duties"><li>해외 액티비티 B2B 플랫폼 기획 및 UX/UI 디자인</li><li>「가자고」 액티비티 B2C 서비스 기획 및 UX/UI 디자인</li></ul></dd></div>
+          </dl>
+          <h3>학력</h3>
+          <dl class="member-career"><div><dt>건국대학교 <span>2008 - 2015</span></dt><dd>산업디자인 학사</dd></div><div><dt>숭실대학교 <span>2007</span></dt><dd>글로벌미디어</dd></div></dl>
+          <p class="member-technologies"><span>EXPERTISE</span>제품 전략·서비스 기획 · B2C 서비스 리드 · PO·PM · AI 프로젝트 관리 · 웹·앱 기획 · 프로젝트 관리 · UX/UI 디자인</p>
+          <a class="resume-download" href="/assets/resumes/sim-jaeyoon-20261205.pdf" download>한 페이지 이력서 PDF</a>
+        <div class="member-portfolio-links"><h3>관련 프로젝트</h3><nav aria-label="경력 프로젝트 상세"><a href="/portfolio/shoppable/">쇼퍼블 ↗</a><a href="/portfolio/zigzag/">지그재그 ↗</a><a href="/portfolio/yanolja-b2b/">야놀자 B2B ↗</a><a href="/portfolio/gajago/">가자고 ↗</a></nav></div></div></details>
+      </article>
+    </section>
+    <section class="about-service-entries" aria-label="맡길 수 있는 작업"><p class="about-section-label">START SMALL / BUILD TOGETHER</p><h2>작은 기능 개선부터,<br>제품의 다음 단계까지.</h2><div><article><h3>화면 · 사용성 개선</h3><p>신청·조회·구매 한 흐름의 기획, UX/UI 디자인과 구현.</p></article><article><h3>업무 자동화 · AI</h3><p>데이터 정리, 반복 입력, 리포트 등 한 가지 업무 자동화.</p></article><article><h3>기존 서비스 부분 개발</h3><p>API·관리자 기능·Flutter 앱 화면 등 필요한 부분 개발.</p></article></div></section>
+    <footer class="about-closing"><p>함께 만들 일을 이야기해요.<small lang="en">LET'S BUILD SOMETHING USEFUL.</small></p><button class="inquiry-inline" data-inquiry-open type="button">프로젝트 문의</button><span class="footer-company">가장들</span></footer>
+    </div>
+  </div>
+</section>
+<div id="loading" class="loading loading-intro" aria-label="가장들 로딩" aria-busy="true">
+  <pre class="loading-intro-field" aria-hidden="true">01 / + : # = _ 0110 + / 001101 % # * 0100 = + / 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001 # = + 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001 # = + 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001 # = + 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001 # = + 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001 # = + 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001 # = + 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001 # = + 1101 _ : 001101 # / + 00110 = * 0101 / + 1101 _ : 0100 # = 0110 / + : 00101 * # 0101 = / + 0110 _ : # 00101 * + 1100 / = 01001 # : + 01101 _ * 00110 / + 0111 # = : 0100 _ + 00110 / * 01001</pre>
+  <div class="loading-intro-media"><video data-loading-video data-src="/assets/loading/gajangdeul-dos-intro-aligned-v35.mp4" muted autoplay playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <span class="loading-intro-spinner" aria-hidden="true"></span>
+  <p class="loading-intro-status" data-loading-status role="status" aria-live="polite">가장들의 공간을 불러오는 중</p>
+  <button class="loading-intro-retry" data-loading-retry type="button" hidden>다시 불러오기</button>
+</div><div id="error" role="alert" hidden></div>
+</main>
+<dialog id="inquiry-dialog" class="inquiry-dialog" aria-labelledby="inquiry-title" aria-describedby="inquiry-intro inquiry-channel-notice">
+  <div class="inquiry-topbar"><p class="inquiry-kicker">프로젝트 이야기</p><button type="button" id="inquiry-close" class="inquiry-close" aria-label="문의 창 닫기">×</button></div>
+  <div class="inquiry-scroll">
+  <h2 id="inquiry-title" tabindex="-1">어떤 도움이 필요하세요?</h2>
+  <p id="inquiry-intro" class="inquiry-intro">정리된 기획서가 없어도 괜찮아요.<br>필요한 일을 한 줄부터 적어주세요.</p>
+  <p id="inquiry-channel-notice" class="inquiry-notice"><strong>작성한 문의는 이메일로 전달됩니다.</strong><a data-inquiry-recipient></a></p>
+  <form id="inquiry-form" novalidate>
+    <p id="inquiry-context" class="inquiry-context" hidden></p>
+    <div class="inquiry-message-group"><label for="inquiry-message">지금 필요한 일</label><p id="inquiry-message-hint" class="inquiry-hint">예: 예약 앱을 만들고 싶은데, 시작 방법이 고민이에요.</p><textarea id="inquiry-message" name="message" rows="3" maxlength="10000" placeholder="만들거나 바꾸고 싶은 내용을 적어주세요." aria-describedby="inquiry-message-hint inquiry-message-error" required></textarea><p id="inquiry-message-error" class="inquiry-error" role="alert" hidden>필요한 작업을 한 줄로 적어주세요.</p></div>
+    <div class="inquiry-email-group"><label for="inquiry-email">회신받을 이메일 <span class="inquiry-optional">(선택)</span></label><p id="inquiry-email-hint" class="inquiry-hint">답변이 필요하시면 이메일을 남겨주세요.</p><input id="inquiry-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="name@example.com" aria-describedby="inquiry-email-hint inquiry-email-error"><p id="inquiry-email-error" class="inquiry-error" role="alert" hidden>이메일 주소를 확인해 주세요.</p></div>
+    <div class="inquiry-honey" aria-hidden="true"><label for="inquiry-website">Website</label><input id="inquiry-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <fieldset class="inquiry-types"><legend>가까운 작업 <span class="inquiry-optional">(선택)</span></legend><div class="inquiry-type-options"><label class="inquiry-type-option"><input type="radio" name="type" value="웹·앱 만들기"><span>웹·앱 만들기</span></label><label class="inquiry-type-option"><input type="radio" name="type" value="기획·디자인"><span>기획·디자인</span></label><label class="inquiry-type-option"><input type="radio" name="type" value="자동화·AI"><span>자동화·AI</span></label><label class="inquiry-type-option"><input type="radio" name="type" value="기존 서비스 개선"><span>기존 서비스 개선</span></label><label class="inquiry-type-option"><input type="radio" name="type" value="아직 정리 중"><span>아직 정리 중</span></label></div></fieldset>
+    <details class="inquiry-extra"><summary><span>예산·일정도 정해졌나요?</span><span class="inquiry-optional">(선택)</span><i aria-hidden="true">+</i></summary><div class="inquiry-fields"><label for="inquiry-budget">예산 <span class="inquiry-optional">(선택)</span><select id="inquiry-budget" name="budget"><option value="">아직 미정</option><option>200만 원 이하</option><option>200~500만 원</option><option>500~1,000만 원</option><option>1,000만 원 이상</option></select></label><label for="inquiry-schedule">희망 일정 <span class="inquiry-optional">(선택)</span><input id="inquiry-schedule" name="schedule" maxlength="200" placeholder="예: 다음 달 / 일정 협의"></label></div></details>
+    <div id="inquiry-copy-fallback" class="inquiry-copy-fallback" hidden><label for="inquiry-copy-text">전송할 문의 내용</label><p>내용을 복사하거나 이메일 앱에서 직접 보내실 수 있어요.</p><textarea id="inquiry-copy-text" rows="5" readonly spellcheck="false"></textarea><div class="inquiry-fallback-actions"><button id="inquiry-copy-button" class="inquiry-copy-secondary" type="button"><span data-copy-label>내용 복사하기</span></button><a id="inquiry-email-fallback" class="inquiry-email-fallback">이메일 앱으로 보내기</a></div></div>
+  </form>
+  </div>
+  <div class="inquiry-action"><button id="inquiry-send" class="inquiry-copy" type="submit" form="inquiry-form"><span data-send-label>보내기</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></button><p id="inquiry-status" class="inquiry-status" role="status" aria-live="polite"></p></div>
+</dialog>
+<p id="spatial-status" class="sr-only" role="status" aria-live="polite"></p>
+<script type="module" src="/loading-status.js"></script>
+<script type="module" src="/loading-intro.js"></script>
+<script type="module" src="/app.js"></script><script type="module" src="/hud.js"></script><script type="module" src="/works.js"></script><script type="module" src="/music.js"></script><script type="module" src="/inquiry.js"></script>
+<script type="module" src="/brand-logo.js"></script>
+</body></html>

@@ -1,0 +1,18 @@
+{
+  "title": "GS홈쇼핑 차세대 EC 플랫폼",
+  "company": "아이티와이즈컨설팅 · GS홈쇼핑",
+  "subtitle": "GS HOME SHOPPING / COMMERCE FOUNDATION",
+  "description": "서로 다른 서비스 요구를 공통 기반으로. 도메인 프레임워크, REST API 통합 인증과 개발팀의 적용을 연결한 플랫폼 개발.",
+  "period": "2013.5.",
+  "role": "백엔드 공통 · 아키텍처팀",
+  "color": "#f0f2e4",
+  "accent": "#456326",
+  "id": "gs-home-shopping",
+  "cover": "/portfolio/gs-home-shopping/index.html?cover=1",
+  "detail": "/portfolio/gs-home-shopping/index.html",
+  "start": "2013-05",
+  "end": "2016-06",
+  "ongoing": false,
+  "contributor": "LEO",
+  "context": "career-project"
+}

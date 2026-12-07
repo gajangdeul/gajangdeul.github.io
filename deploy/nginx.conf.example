@@ -1,0 +1,45 @@
+# Include this server block in your Nginx configuration.
+# Replace example.com and root. Serve HTTPS via your TLS terminator or certificate configuration.
+server {
+    listen 80;
+    server_name example.com;
+    root /var/www/gajangdeul/public;
+    index index.html;
+    charset utf-8;
+    autoindex off;
+    etag on;
+
+    types {
+        text/html html htm;
+        text/css css;
+        application/javascript js mjs;
+        application/json json;
+        image/png png;
+        image/jpeg jpg jpeg;
+        image/webp webp;
+        image/svg+xml svg;
+        image/gif gif;
+        image/avif avif;
+        audio/mpeg mp3;
+        audio/ogg ogg;
+        audio/wav wav;
+        video/mp4 mp4;
+        video/webm webm;
+        model/gltf-binary glb;
+        model/gltf+json gltf;
+        application/wasm wasm;
+        font/woff woff;
+        font/woff2 woff2;
+        font/ttf ttf;
+        application/octet-stream bin;
+        text/plain txt md;
+    }
+    default_type application/octet-stream;
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-Frame-Options SAMEORIGIN always;
+    add_header Cache-Control "public, max-age=0, must-revalidate" always;
+
+    location / {
+        try_files $uri $uri/ $uri.html =404;
+    }
+}

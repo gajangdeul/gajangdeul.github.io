@@ -1,0 +1,13 @@
+{
+  "id": "naver-media",
+  "title": "네이버 미디어",
+  "company": "NHN",
+  "subtitle": "SPORTS / REAL-TIME MEDIA / NEWS & COMMENTS",
+  "description": "네이버 스포츠 TL, 월드컵·올림픽 실시간 중계와 뉴스·댓글 개발.",
+  "period": "2005.3.",
+  "role": "스포츠·미디어 미디어서비스 개발",
+  "cover": "/portfolio/naver-media/index.html?cover=1",
+  "detail": "/portfolio/naver-media/index.html",
+  "color": "#11221b",
+  "accent": "#cfff63"
+}

@@ -1,0 +1,92 @@
+/* Active billboard demonstrations. No generic whole-board float is added. */
+html.cover.cover-motion-suspended *,html.cover.cover-motion-suspended *::before,html.cover.cover-motion-suspended *::after{animation-play-state:paused!important;transition:none!important}
+html.cover .hero .cover-step-active{transition:background .5s,border-color .5s,box-shadow .5s,opacity .5s,color .5s}
+/* ABLE: selecting a physical room changes its timetable and work inspector. */
+html.cover .hero .ops-space{transition:background .5s,border-color .5s,box-shadow .5s,translate .5s}
+html.cover .hero .ops-space.cover-step-active{background:#d8f2b5;border-color:#80ae46;box-shadow:inset 0 0 0 4px #f7ffe5,0 0 0 3px #92bc5866,0 8px 10px #4c742c22;translate:0 -5px}
+html.cover .hero .ops-space:not(.cover-step-active){background:#f3f5ed;border-color:#b5c2a6}
+html.cover .hero .ops-timeline-row{transition:background .5s}
+html.cover .hero .ops-timeline-row.cover-step-active{background:#b8dd8838}
+html.cover .hero .ops-timeline-row.cover-step-active .ops-booking{background:#8e59e8;color:#fff;box-shadow:0 0 0 2px #ffffffa8,0 4px 12px #8e59e83d}
+html.cover .hero .ops-task-panel h4{color:#446a29}
+html.cover .hero .ops-progress>div>i{animation:cover-ops-progress 6.6s ease-in-out infinite}
+@keyframes cover-ops-progress{0%,100%{width:24%}31%{width:54%}64%{width:92%}}
+/* NDL: selected document and the reading preview change together. */
+html.cover .hero .edms-doc-row{transition:background .5s,border-color .5s}
+html.cover .hero .edms-doc-row.cover-step-active{background:#314e73;box-shadow:inset 4px 0 #8eb8ff}
+html.cover .hero .edms-paper::after{content:'';position:absolute;left:9%;right:9%;height:2px;background:linear-gradient(90deg,transparent,#7da7d5aa,transparent);animation:cover-document-scan 3.4s ease-in-out infinite;pointer-events:none}
+@keyframes cover-document-scan{0%,100%{top:20%;opacity:0}15%,80%{opacity:.8}90%{top:88%;opacity:0}}
+/* EBS: real learning/search screens plus the migration/check/review ribbon. */
+html.cover .hero .ebs-hero-engineering{position:relative;overflow:hidden}
+html.cover .hero .ebs-hero-engineering::after{content:'';position:absolute;bottom:0;left:0;height:3px;background:#f0784d;animation:cover-ebs-progress 7.2s ease-in-out infinite}
+html.cover .hero .ebs-hero-engineering>p{align-items:center}
+html.cover .hero .cover-ebs-step{display:inline-block;font:inherit;font-weight:500;padding:.5em .6em;border-radius:.5em;transition:background .4s,color .4s;white-space:nowrap}
+html.cover .hero .cover-ebs-step.cover-step-active{background:#f0784d;color:#fff;box-shadow:0 4px 12px #f0784d22}
+@keyframes cover-ebs-progress{0%,100%{width:5%}30%{width:35%}63%{width:68%}94%{width:100%}}
+/* SNAAAPER: the actual photos slide, independent of pointer interaction. */
+html.cover .hero [data-snap-rail]{scroll-behavior:smooth}
+html.cover .hero [data-snap-dots]>i.is-current{background:#e44767;transform:scale(1.5);transition:background .4s,transform .4s}
+/* GS SHOP: actual service images cycle while the common foundation is traced. */
+html.cover .hero .gs-node{transition:color .4s,background .4s,box-shadow .4s}
+html.cover .hero .gs-node.cover-step-active{color:#edffbf;background:#48602c;box-shadow:0 0 0 2px #d5ef9c66}
+/* GIFTICON: selection, message and gift screens are actual public screenshots. */
+html.cover .hero .gifticon-device.cover-step-active{box-shadow:0 0 0 3px #fff6,0 22px 45px #b82d6350}
+html.cover .hero .gifticon-connection-chip>i{animation:cover-gift-connect 2.4s ease-in-out infinite}
+@keyframes cover-gift-connect{0%,100%{translate:0 0;opacity:.55}55%{translate:4px -4px;opacity:1}}
+/* NAVER: fixed historical score; only the live/news/comments context advances. */
+html.cover .hero .sports-card-row{transition:background .5s,opacity .5s;border-radius:5px}
+html.cover .hero .sports-card-row.cover-step-active{background:#c2f47e26;box-shadow:inset 3px 0 #c2f47e;opacity:1}
+html.cover .hero .sports-card-row:not(.cover-step-active){opacity:.58}
+html.cover .hero .sports-timeline{position:relative}
+html.cover .hero .sports-timeline::after{content:'';position:absolute;left:0;top:calc(50% - 1px);height:2px;width:var(--cover-sports-progress,33%);max-width:100%;background:#c2f47e90;transition:width .9s ease;pointer-events:none}
+/* KAMO: a presentation focus moves across controls in the real play screenshot. */
+html.cover .hero .brainup-device{transition:box-shadow .5s,filter .5s}
+html.cover .hero .brainup-device.cover-step-active{box-shadow:0 0 0 3px #fff7,14px 22px 34px #58410745;filter:brightness(1.06)}
+html.cover .hero .cover-game-focus{position:absolute;width:18%;height:9%;border:2px solid #fff9b4;border-radius:24%;box-shadow:0 0 0 4px #ffcd3544,0 0 18px #fff19b88;pointer-events:none;transition:left .6s,top .6s;animation:cover-game-select 1.9s ease-in-out infinite}
+@keyframes cover-game-select{0%,100%{scale:1;opacity:.5}45%,65%{scale:1.14;opacity:1}}
+/* ON VACATION: request, wait and confirmed result, always labelled as demo. */
+html.cover .hero .pay-table-row{transition:background .5s,box-shadow .5s}
+html.cover .hero .pay-table-row.cover-step-active{background:#9ec4ff17;box-shadow:inset 3px 0 #98b8f5}
+html.cover .hero .pay-range>.cover-step-active{background:#6d8cc6;color:#fff;border-radius:20px}
+@media(prefers-reduced-motion:reduce){html.cover *,html.cover *::before,html.cover *::after{animation-play-state:paused!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* COVER CALLOUT REVIEW — unique annotations, preserving actual product cards. */
+/* KAMO: light play typography beside the real game devices. */
+html.cover .hero .brainup-release-chip{display:flex;align-items:center;gap:.7vw;left:47%;bottom:5%;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;color:#645425}
+html.cover .hero .brainup-release-chip>span{font-size:0;opacity:1;letter-spacing:0}
+html.cover .hero .brainup-release-chip>span:after{font-size:.65vw;letter-spacing:.12em;padding-bottom:.5vw}
+html.cover .hero .brainup-release-chip:before{font-size:1.8vw;width:1.8vw;height:1.8vw}
+html.cover .hero .brainup-release-chip>b{display:none}
+/* NAVER: a play ring and an open live caption, no large filled badge. */
+html.cover .hero .sports-live-chip{left:1%;bottom:-1%;padding:0 0 .8vw;gap:.9vw;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;color:#dcebcf}
+html.cover .hero .sports-live-chip>i{font-size:0;width:2.3vw;height:2.3vw;flex-basis:2.3vw}
+html.cover .hero .sports-live-chip>i:before{font-size:.75vw}
+html.cover .hero .sports-live-chip>div{font-size:1vw;line-height:1.35;max-width:18vw;font-weight:500}
+html.cover .hero .sports-live-chip small{font-size:.58vw;line-height:1.5;color:#90a68b;opacity:1;margin-top:.35vw}
+html.cover .hero .sports-live-chip:after{left:3.2vw}
+/* GIFTICON: a fine gift-bow/thread signature instead of a dark plaque. */
+html.cover .hero .gifticon-connection-chip{padding:0 0 .6vw;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;left:3%;bottom:4%;gap:.85vw;color:#9d3458}
+html.cover .hero .gifticon-connection-chip>i{position:relative;width:2vw;height:1.8vw;font-size:0;flex:0 0 2vw}
+html.cover .hero .gifticon-connection-chip>i:before,html.cover .hero .gifticon-connection-chip>i:after{content:'';position:absolute;width:1.1vw;height:.65vw;top:.25vw;border:1px solid #ae496c;border-radius:65% 65% 25% 65%}
+html.cover .hero .gifticon-connection-chip>i:before{left:0;transform:rotate(32deg)}
+html.cover .hero .gifticon-connection-chip>i:after{right:0;transform:rotate(145deg)}
+html.cover .hero .gifticon-connection-chip>span{font-size:.8vw;line-height:1.5;letter-spacing:-.02em}
+html.cover .hero .gifticon-connection-chip b{font-weight:500}
+html.cover .hero .gifticon-connection-chip:after{content:'';position:absolute;left:2.85vw;bottom:0;width:72%;height:1px;background:linear-gradient(90deg,#b3637d88,transparent)}
+/* GS SHOP: a bare technical bus, with current-layer underline and signal paths. */
+html.cover .hero .gs-foundation-strip{padding:1vw .2vw;background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;color:#2c4430;gap:1vw}
+html.cover .hero .gs-foundation-strip .gs-node{border:0;border-bottom:1px solid transparent;border-radius:0;padding:.5vw .2vw;font-size:.65vw;background:none;color:#6f8061;transition:color .5s,border-color .5s}
+html.cover .hero .gs-foundation-strip .gs-node.cover-step-active{background:none;border-bottom-color:#6d8939;color:#223821;box-shadow:none}
+html.cover .hero .gs-foundation-strip>i{max-width:4vw;background:#7a915e55}
+html.cover .hero .gs-foundation-strip>i:after{background:#536f2c;box-shadow:none}
+/* SHOPPABLE: an editorial ruled caption below the phone, preserving its route. */
+html.cover .hero .phone-label{padding:.8vw 0 .4vw;margin:1.5vh 0 0;background:none;box-shadow:none;border-top:1px solid #30372899;color:#303728;transform:rotate(-2deg);font-size:.68vw;letter-spacing:.06em}
+html.cover .hero .phone-label>i{display:grid;place-items:center;width:1.6vw;height:1.6vw;border:1px solid #4a513e55;border-radius:50%;font-size:1.1vw;background:#cbf26c66}
+/* EBS: an open before/after baseline; learning UI remains a real browser card. */
+html.cover .hero .ebs-hero-engineering{background:transparent;border:0;border-top:1px solid #bccbb3;border-radius:0;box-shadow:none;padding:1.3vw .3vw 1.1vw}
+html.cover .hero .ebs-hero-engineering::after{height:1px;background:#d06a44}
+html.cover .hero .cover-ebs-step{background:none;border-radius:0;color:#829275;border-bottom:1px solid transparent;padding:.4em .1em}
+html.cover .hero .cover-ebs-step.cover-step-active{background:none;color:#b95834;border-bottom-color:#b95834;box-shadow:none}
+/* YANOLJA: route annotations stay on their orbital map without glass pills. */
+html.cover .hero .route-label{border:0;border-radius:0;background:transparent;backdrop-filter:none;box-shadow:none;padding:.4vw 0;gap:.65vw;color:#d5e2ff;letter-spacing:.11em}
+html.cover .hero .route-label>i{box-shadow:0 0 .5vw #c8f57855}

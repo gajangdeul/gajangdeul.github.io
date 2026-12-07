@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ede9e1"><title>쇼퍼블 — 취향의 발견부터 상품 탐색까지 | 가장들</title><meta name="description" content="쇼퍼블 제품 기획·UX/UI·모델 학습과 엔진 기술 리드, 이미지 검색 파이프라인·백엔드·AWS 운영을 연결한 프로젝트 사례."><script>if(new URLSearchParams(location.search).has('cover'))document.documentElement.classList.add('cover');</script><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./phone-frame.css"><link rel="stylesheet" href="./technical.css"><link rel="stylesheet" href="../contribution-badges.css"><link rel="stylesheet" href="../team-contributions.css"><link rel="stylesheet" href="../company-identity.css"></head>
+<body>
+<header class="case-nav"><a class="brand" href="/">가장들 <span>WORKS</span></a><a class="nav-name" href="#scope">SHOPPABLE / PRODUCT CASE</a><a class="nav-contact" href="/?inquiry=1" data-inquiry-open>프로젝트 문의 ↗</a></header>
+<main>
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="editorial-photo" aria-hidden="true"><img src="./assets/fashion-editorial.webp" alt="" width="1672" height="941" fetchpriority="high"></div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="hero-copy"><p class="eyebrow project-identity"><strong class="company-name">포그티브</strong><span class="project-category">쇼퍼블 · 패션 탐색</span></p><h1 id="hero-title">쇼퍼블<span>좋아하는 룩에서,<br>나의 쇼핑으로.</span></h1><p class="hero-description">영감 피드·개인화 코디·이미지 검색을<br>하나의 쇼핑 경험으로.</p><div class="contribution-badges" aria-label="팀원 담당 업무"><span>PO/PM·UX/UI</span><span>ML 모델·학습</span><span>백엔드·엔진 리드</span><span>검색 API·AWS</span></div><a class="hero-scroll" href="#scope">경험과 설계 살펴보기 <span>↓</span></a></div>
+  <div class="style-signal" aria-hidden="true"><i></i><i></i><i></i><i></i><span>STYLE, RECOGNIZED.</span><b></b></div>
+  <div class="hero-phone"><div class="device"><div class="device-viewport"><div class="hero-screen-track"><img src="./assets/ui-1.webp" alt="쇼퍼블 트렌드 영감 피드 원본 UI" width="335" height="738" fetchpriority="high"><img src="./assets/ui-2.webp" alt="개인화 코디 추천 원본 UI" width="335" height="738"><img src="./assets/ui-3.webp" alt="비슷한 스타일 추천 원본 UI" width="335" height="738"><img src="./assets/ui-4.webp" alt="이미지 기반 상품 검색 원본 UI" width="335" height="738"><img src="./assets/ui-1.webp" alt="" aria-hidden="true" width="335" height="738"></div></div></div><div class="phone-label"><span>IMAGE → STYLE → ITEM</span><i aria-hidden="true">↗</i></div></div>
+  <div class="hero-meta"><div><span>PROJECT</span><strong>쇼퍼블 · 패션 탐색 서비스</strong></div><div><span>ROLE</span><strong>PO/PM·UX/UI / ML / 백엔드·검색 인프라</strong></div><div><span>PERIOD</span><strong>2020.7.</strong></div><div><span>EXPERIENCE</span><strong>B2C · IMAGE DISCOVERY</strong></div></div>
+  <button class="motion-toggle" type="button" id="motion-toggle" aria-pressed="false">모션 멈춤</button>
+</section>
+<nav class="chapter-nav" aria-label="쇼퍼블 프로젝트 내용"><a href="#scope">역할</a><a href="#experience">제품 경험</a><a href="#discovery">이미지 탐색</a><a href="#learning">학습·튜닝</a><a href="#architecture">제품·엔진 구조</a><a href="#team-contributions">팀 기여</a><a href="#management">프로젝트 관리</a><a href="#measurement">검증 설계</a></nav>
+
+<section class="scope section-pad" id="scope">
+  <div class="section-intro"><p class="eyebrow">01 / ONE PRODUCT, CONNECTED ROLES</p><h2>하나의 제품,<br><em>연결되는 역할.</em></h2><p>마음에 드는 코디와 상품 사이의 거리를 좁히는 서비스.<br>제품 기획·UX/UI, 모델 학습과 엔진 기술 리드,<br>백엔드·이미지 검색 파이프라인·운영까지 연결.</p></div>
+  <div class="problem-line"><span>THE STARTING POINT</span><p>코디는 SNS에, 상품은 여러 쇼핑몰에.<br>흩어진 정보와 이미지로 시작하는 탐색 사이의 간극.</p></div>
+  <p class="scope-role-line">PRODUCT &amp; MODEL DEVELOPMENT / JAY의 담당 범위</p>
+  <div class="role-grid"><article><span>PRODUCT LEAD</span><h3>제품의 방향</h3><p>B2C 서비스 전체 리드.<br>서비스의 목표와 실행 계획을 연결하고,<br>작업의 우선순위와 진행 이슈 조율.</p></article><article><span>UX / UI DESIGN</span><h3>사용자의 흐름</h3><p>영감 피드부터 코디 추천,<br>비슷한 스타일과 상품 탐색까지.<br>서비스 경험을 화면으로 설계.</p></article><article><span>ML MODEL &amp; TRAINING</span><h3>모델과 학습</h3><p>데이터·라벨 기준과 실험 설계.<br>모델·학습 코드 직접 구현,<br>학습 실행·평가·파라미터 튜닝.</p></article><article><span>ENGINE PROJECT MANAGEMENT</span><h3>기술과 제품의 접점</h3><p>유사 상품 검색·클러스터링·속성 추출<br>엔진의 목표와 일정 관리.<br>의존 관계·주요 이슈와 서비스 연계 조율.</p></article></div>
+  <div class="scope-caption"><span>제품에서 구현까지</span><p>제품·모델 개발 / 엔진 기술 리드<br>백엔드·이미지 검색 파이프라인·운영.</p></div>
+</section>
+
+<section class="experience" id="experience">
+  <div class="experience-title"><p class="eyebrow">02 / A VISUAL JOURNEY</p><h2>취향은,<br><em>이미지에서 시작.</em></h2><p>발견한 장면이 다음 탐색의 출발점이 되는 경험.</p></div>
+  <div class="screen-gallery">
+    <article><div class="screen-number">01 / INSPIRATION</div><div class="device"><div class="device-viewport"><img src="./assets/ui-1.webp" alt="쇼퍼블 패션 트렌드 피드" width="335" height="738" loading="lazy"></div></div><h3>요즘 뭐 입지?</h3><p>트렌드와 셀럽 코디에서<br>시작하는 스타일 발견.</p></article>
+    <article><div class="screen-number">02 / PERSONAL STYLE</div><div class="device"><div class="device-viewport"><img src="./assets/ui-2.webp" alt="취향 기반 코디 추천" width="335" height="738" loading="lazy"></div></div><h3>오늘 뭐 입지?</h3><p>내 취향에 맞는 코디를<br>모아 보는 추천 경험.</p></article>
+    <article><div class="screen-number">03 / SIMILAR LOOKS</div><div class="device"><div class="device-viewport"><img src="./assets/ui-3.webp" alt="선택한 코디와 비슷한 스타일 추천" width="335" height="738" loading="lazy"></div></div><h3>이 코디가 좋다면.</h3><p>좋아한 룩을 기준으로<br>비슷한 스타일로 확장.</p></article>
+    <article><div class="screen-number">04 / IMAGE TO ITEM</div><div class="device"><div class="device-viewport"><img src="./assets/ui-4.webp" alt="이미지로 비슷한 상품을 찾는 쇼퍼블 화면" width="335" height="738" loading="lazy"></div></div><h3>이 옷이 궁금하다면.</h3><p>코디의 이미지에서<br>비슷한 상품 탐색으로.</p></article>
+  </div>
+  <p class="gallery-caption">팀 공개 포트폴리오에 수록된 쇼퍼블 원본 UI</p>
+</section>
+
+<section class="discovery section-pad" id="discovery">
+  <div class="discovery-copy"><p class="eyebrow">03 / FROM LOOK TO ITEM</p><h2>이름을 몰라도,<br><em>좋아하는 건 아니까.</em></h2><p class="large-copy">상품명을 떠올리는 검색에서,<br>이미지를 따라가는 발견으로.</p><p>피드에서 본 코디를 다시 검색어로 번역하는 대신,<br>좋아하는 이미지를 다음 탐색의 기준으로 연결.<br>제품 화면과 이미지 엔진이 만나는 지점.</p><div class="discovery-switch" role="group" aria-label="쇼퍼블 탐색 단계 선택"><button type="button" data-step="inspiration" aria-pressed="true">영감</button><button type="button" data-step="style" aria-pressed="false">스타일</button><button type="button" data-step="item" aria-pressed="false">상품</button></div><div class="discovery-step-text" id="discovery-step-text" aria-live="polite"><strong>영감에서 출발</strong><p>트렌드 피드에서 마음에 드는 코디 발견.</p></div></div>
+  <div class="discovery-art"><span class="art-word" aria-hidden="true">LOOK<br><i>closer.</i></span><div class="discovery-image"><img src="./assets/fashion-editorial.webp" alt="이미지 탐색의 분위기를 표현한 패션 에디토리얼" width="1672" height="941" loading="lazy"><div class="focus-frame" aria-hidden="true"><span>VISUAL SIGNAL</span></div></div><div class="discovery-device device"><div class="device-viewport"><img id="discovery-screen" src="./assets/ui-1.webp" alt="영감 단계: 쇼퍼블 트렌드 피드 원본 UI" width="335" height="738" loading="lazy"></div></div><p>이미지와 UI를 연결한 사례 소개 연출 · 실제 검색 실행 기능 아님</p></div>
+</section>
+
+<section class="learning-section section-pad" id="learning" aria-labelledby="learning-title">
+  <div class="learning-intro"><div><p class="eyebrow">04 / DATA, LEARNING &amp; TUNING</p><h2 id="learning-title">검색 품질을 만드는,<br><em>데이터와 학습 기준.</em></h2></div><p>같은 옷도 촬영 각도·포즈·조명에 따라 다른 이미지.<br>모델·학습 코드 직접 구현과 학습 실행,<br>결과 검토·파라미터 튜닝까지 연결.</p></div>
+
+  <div class="data-policy-board">
+    <div class="data-policy-heading"><span>DATA DEFINITION</span><h3>라벨 하나에도,<br>같은 판단 기준.</h3><p>품목별 속성 정의와 적용 조건,<br>작업자용 판정 설명을 학습 데이터의 해석 기준으로 정리.</p></div>
+    <div class="data-policy-cards"><article><span>01 / CATEGORY</span><h4>품목에 맞는 속성</h4><p>상품 종류에 따라 관찰할 특징과 적용 가능한 속성 구분.</p><i aria-hidden="true">↗</i></article><article><span>02 / DEFINITION</span><h4>명칭과 설명의 일치</h4><p>해석 차이를 줄이기 위한 작업자용 명칭과 판정 설명 정리.</p><i aria-hidden="true">≡</i></article><article><span>03 / CONDITIONS</span><h4>애매한 경계의 기준</h4><p>일관된 판단을 위한 적용 제외 조건과 복수 특징의 선택 기준 명시.</p><i aria-hidden="true">↔</i></article></div>
+  </div>
+
+  <div class="learning-lab">
+    <div class="learning-lab-head"><span>FASHION IMAGE LEARNING</span><p>데이터 정의 <i>→</i> 구현·학습 <i>→</i> 조건별 평가 <i>→</i> 파라미터 튜닝</p></div>
+    <div class="learning-map" role="img" aria-label="품목·상품 영역·촬영 조건을 고려한 이미지 표현 학습과, 검색·클러스터링·속성 추출의 평가 결과를 다음 학습 기준으로 연결한 개념도">
+      <div class="learning-inputs"><span class="learning-label">WHAT TO RECOGNIZE</span><div><i aria-hidden="true">▧</i><strong>상품 중심 영역</strong><small>배경과 구분할 대상</small></div><div><i aria-hidden="true">↻</i><strong>서로 다른 촬영 조건</strong><small>각도 · 포즈 · 조명</small></div><div><i aria-hidden="true">⌘</i><strong>유사·상이 판단</strong><small>상품과 스타일의 기준</small></div></div>
+      <div class="learning-embedding"><span class="learning-label">MODEL &amp; TRAINING CODE</span><div class="embedding-orbit" aria-hidden="true"><i></i><i></i><i></i><b>IMAGE<br><em>embedding</em></b><span></span><span></span><span></span><span></span><span></span><span></span></div><p>모델·학습 코드 구현<br>학습 실행 · 파라미터 튜닝</p></div>
+      <div class="learning-outputs"><span class="learning-label">WHAT TO VALIDATE</span><div><strong>유사 상품 검색</strong><small>다른 사진 속 같은 상품</small></div><div><strong>클러스터링</strong><small>묶음 안의 일관성과 경계</small></div><div><strong>속성 추출</strong><small>상품 특징과 사용자 언어</small></div></div>
+    </div>
+    <div class="learning-feedback"><span aria-hidden="true">↶</span><p><strong>결과 검토 → 오류 유형 정리 → 학습·판정 기준 재검토</strong><small>제품 요구와 모델의 개선 과제를 같은 기준으로 연결</small></p><b>REVIEW LOOP</b></div>
+  </div>
+
+  <div class="quality-workbench" aria-labelledby="quality-title">
+    <div class="quality-workbench-title"><div><p class="eyebrow">QUALITY REVIEW</p><h3 id="quality-title">엔진마다 다른,<br>품질을 보는 질문.</h3></div><p>지표와 함께 확인할 것은<br>어떤 조건에서 결과가 어긋나는지.</p></div>
+    <div class="quality-tabs" role="tablist" aria-label="엔진별 평가 관점"><button type="button" id="quality-tab-search" role="tab" aria-selected="true" aria-controls="quality-panel" data-quality="search">유사 상품 검색 <span>01</span></button><button type="button" id="quality-tab-cluster" role="tab" aria-selected="false" aria-controls="quality-panel" data-quality="cluster" tabindex="-1">클러스터링 <span>02</span></button><button type="button" id="quality-tab-attribute" role="tab" aria-selected="false" aria-controls="quality-panel" data-quality="attribute" tabindex="-1">속성 추출 <span>03</span></button></div>
+    <div class="quality-panel" id="quality-panel" role="tabpanel" aria-labelledby="quality-tab-search" tabindex="0" data-mode="search">
+      <div class="quality-question"><span id="quality-kicker">IMAGE RETRIEVAL</span><h4 id="quality-question">사진이 달라도,<br>같은 상품을 찾는가?</h4><p id="quality-description">입력 이미지와 상위 검색 결과의 상품 정합성 검토. 배경이 비슷한 이미지와 실제 상품이 같은 이미지를 구분.</p><div class="quality-concept" aria-hidden="true"><div class="concept-image"><svg viewBox="0 0 120 120"><path d="m38 21 15-8h14l15 8 25 25-17 17-12-11v53H42V52L30 63 13 46Z" fill="currentColor"/><path d="M53 13c0 13 14 13 14 0M42 52V32M78 52V32" fill="none" stroke="var(--paper)" stroke-width="2"/></svg><span>INPUT</span></div><i>→</i><div class="concept-candidates"><b></b><b></b><b></b><span id="quality-concept-label">상품 단위 비교</span></div></div></div>
+      <div class="quality-review"><div class="quality-review-head"><span>REVIEW MATRIX</span><span>조건 / 판정 / 다음 확인</span></div><div id="quality-review-rows"><article><span>01</span><div><strong>촬영 조건</strong><p>각도·포즈·조명 변화에서 상품의 특징 유지 여부</p></div></article><article><span>02</span><div><strong>정답과 결과</strong><p>상위 결과에 실제 같은 상품이 포함되는지 비교</p></div></article><article><span>03</span><div><strong>오류의 원인</strong><p>배경·색상 등 특정 단서에 결과가 치우치는지 검토</p></div></article></div><div class="quality-next"><span>→</span><p><strong>다음 검토</strong><span id="quality-next">조건별 실패 사례를 모아 데이터 구성·학습 기준·결과 판정의 개선 순서 결정.</span></p></div></div>
+    </div>
+    <p class="quality-note">학습·평가 업무를 설명하기 위한 공개용 재구성. 도식은 개념 표현이며 수치·실시간 검색 결과를 나타내지 않음.</p>
+  </div>
+</section>
+
+
+<section class="architecture section-pad" id="architecture" aria-labelledby="architecture-title">
+  <div class="architecture-title"><p class="eyebrow">05 / PRODUCT × INTELLIGENCE</p><h2 id="architecture-title">보이는 경험 뒤,<br><em>연결되는 엔진.</em></h2><p>B2C 서비스와 유사 상품 검색·클러스터링·속성 추출.<br>하나의 제품 안에서 데이터·엔진·서비스가 이어지는 흐름.</p></div>
+  <div class="architecture-board">
+    <div class="architecture-board-head"><span>SHOPPABLE / SERVICE CONNECTION MAP</span><b><i></i> ONE PRODUCT</b></div>
+    <div class="service-lanes" role="img" aria-labelledby="service-lanes-title" aria-describedby="service-lanes-desc">
+      <h3 class="sr-only" id="service-lanes-title">쇼퍼블 오프라인 인덱싱과 온라인 이미지 검색</h3><p class="sr-only" id="service-lanes-desc">상품 이미지는 학습된 모델로 임베딩을 생성해 벡터 데이터베이스에 인덱싱. 사용자 요청 이미지는 질의 임베딩을 생성해 같은 벡터 데이터베이스에서 유사 상품을 검색하고, API를 통해 제품 경험에 연결. JAY는 제품·UX/UI·모델과 학습 코드 구현·학습 및 튜닝·엔진 PM. JUDE는 백엔드 전체 개발과 엔진 기술 리드. LEO는 이미지 처리 파이프라인·Milvus 저장 및 색인·검색 API·AWS 운영 담당.</p>
+      <div class="service-model-strip"><span>MODEL DEVELOPMENT</span><strong>모델·학습 코드 구현 → 학습·튜닝 → 학습된 모델</strong><small>공통 이미지 표현을 서비스의 두 흐름에 연결</small></div>
+      <div class="service-lane"><div class="service-lane-label"><span>OFFLINE</span><strong>상품 데이터<br>인덱싱</strong><small>검색 전 준비</small></div><div class="service-lane-nodes"><article><span>01 / CATALOG</span><strong>상품·코디 이미지</strong><small>이미지와 상품 정보</small></article><i aria-hidden="true">→</i><article><span>02 / ENCODING</span><strong>임베딩 생성</strong><small>학습된 모델 적용</small></article><i aria-hidden="true">→</i><article class="service-vector"><span>03 / INDEX</span><strong>벡터 DB·인덱스</strong><small>검색 가능한 표현 저장</small></article><i aria-hidden="true">→</i><article><span>04 / READY</span><strong>검색 대상 준비</strong><small>상품 정보와 연결</small></article></div></div>
+      <div class="service-shared-index"><span>같은 벡터 공간</span><i aria-hidden="true">↓</i><span>저장된 상품 표현을 질의와 비교</span></div>
+      <div class="service-lane service-lane-online"><div class="service-lane-label"><span>ONLINE</span><strong>사용자 요청<br>이미지 검색</strong><small>요청 시 처리</small></div><div class="service-lane-nodes"><article><span>01 / QUERY</span><strong>요청 이미지</strong><small>사용자가 고른 장면</small></article><i aria-hidden="true">→</i><article><span>02 / INFERENCE</span><strong>질의 임베딩</strong><small>입력 이미지의 표현</small></article><i aria-hidden="true">→</i><article class="service-vector"><span>03 / RETRIEVAL</span><strong>유사 벡터 검색</strong><small>벡터 DB에서 결과 조회</small></article><i aria-hidden="true">→</i><article><span>04 / EXPERIENCE</span><strong>API → B2C 화면</strong><small>스타일·상품 탐색</small></article></div></div>
+      <div class="service-engine-strip"><span>ENGINE OUTPUTS</span><strong>유사 상품 검색</strong><strong>클러스터링</strong><strong>속성 추출</strong></div>
+    </div>
+    <div class="architecture-note"><span>서비스 연계 구조 재구성</span><p>원본 기술 자료의 오프라인 인덱싱·온라인 질의 흐름을 공개 범위로 재구성.</p></div>
+  </div>
+</section>
+
+<section class="team-contributions" id="team-contributions" data-team-case="shoppable"></section>
+
+<section class="management section-pad" id="management">
+  <div class="management-title"><p class="eyebrow">06 / THE WORK BETWEEN THE TEAMS</p><h2>제품과 엔진,<br><em>같은 방향으로.</em></h2><p>제품 요구·모델 구현·검증을 연결하고,<br>일정·의존 관계·의사결정을 함께 관리.</p><div class="pm-stamp" aria-hidden="true"><span>ALIGN</span><i>↗</i><span>BUILD</span><i>↗</i><span>LEARN</span></div></div>
+  <div class="management-process"><article><span>01</span><div><p>GOAL &amp; SCOPE</p><h3>제품 문제와 실험 범위</h3><p>이미지 탐색의 문제를 검색·클러스터링·속성 추출 과제로 구분.<br>실험 방향과 결과를 판단할 기준, 서비스 적용 범위 정리.</p><small>제품 목표 / 실험 설계 / 작업 범위</small></div></article><article><span>02</span><div><p>PLAN &amp; RESOURCES</p><h3>데이터와 학습 준비</h3><p>품목·속성 정의와 경계 사례의 라벨 기준 설계.<br>데이터 준비·모델 작업·서비스 연계의 의존 관계와 일정 조율.</p><small>라벨 기준 / 준비 조건 / 우선순위</small></div></article><article><span>03</span><div><p>ISSUES &amp; DECISIONS</p><h3>구현·학습·튜닝 실행</h3><p>모델·학습 코드 직접 구현과 학습 실행.<br>결과를 검토하며 파라미터를 조정하고, 실패 조건을 다음 실험에 반영.</p><small>코드 구현 / 학습 / 파라미터 튜닝</small></div></article><article><span>04</span><div><p>FEEDBACK &amp; OKR</p><h3>검증과 서비스 통합</h3><p>검색 결과·속성 판정과 제품 화면의 연결 검토.<br>엔진·API 협업 이슈, OKR·실행 점검을 후속 개선 과제로 연결.</p><small>결과 검토 / 서비스 연계 / 후속 개선</small></div></article><p class="process-note">프로젝트 수행 범위를 기준으로 정리한 협업 흐름 · 개별 스프린트 일정의 재현 아님</p></div>
+  <div class="decision-table"><div class="decision-table-title"><span>SHARED QUESTIONS</span><h3>같은 제품을 바라보는<br>서로 다른 질문.</h3></div><div><p><span>제품</span>좋아한 코디가 다음 탐색으로 이어지는가?</p><p><span>디자인</span>화면마다 탐색 기준과 다음 행동이 선명한가?</p><p><span>엔진</span>기술 결과가 서비스의 기능 요구와 연결되는가?</p><p><span>실행</span>지금 해결할 이슈와 다음 작업의 순서가 명확한가?</p></div></div>
+</section>
+
+<section class="measurement section-pad" id="measurement"><div><p class="eyebrow">07 / QUALITY &amp; VALIDATION</p><h2>품질을 설명하는,<br><em>판정과 측정.</em></h2><p>상품의 정합성·속성의 정의·서비스 연결.<br>서로 다른 품질 질문에 맞춘 검증 설계.</p></div><div class="measurement-cards"><article><span>RETRIEVAL</span><h3>상위 결과의 상품 정합성</h3><p>질의 이미지의 실제 상품과 검색 결과를 비교. 촬영 조건이 달라진 경우도 별도로 검토.</p><small>평가 단위: 질의 이미지 / 상위 검색 결과 / 상품 일치</small></article><article><span>ATTRIBUTES</span><h3>정의와 추출 결과의 일치</h3><p>품목별 적용 조건과 정답 기준을 두고, 이미지의 속성·스타일 해석 결과 비교.</p><small>평가 단위: 품목 / 속성 정의 / 정답과 추출 결과</small></article><article><span>INTEGRATION</span><h3>엔진에서 제품까지의 연결</h3><p>상품 인덱싱·이미지 요청·검색 결과·화면 노출의 접점을 확인하고 개선 이슈 분류.</p><small>평가 단위: 데이터 처리 / API 응답 / 다음 탐색 행동</small></article></div><p class="measurement-caption">제품·엔진 통합을 위한 검증 설계</p></section>
+
+<section class="archive section-pad"><div class="archive-head"><p class="eyebrow">THE ACTUAL PRODUCT</p><h2>화면에 남은,<br><em>취향의 연결.</em></h2></div><a class="archive-image" href="./assets/shoppable-original-four-screens.png" target="_blank" rel="noopener"><img src="./assets/shoppable-original-four-screens.webp" alt="쇼퍼블 트렌드 피드, 취향 코디, 비슷한 스타일, 이미지 상품 검색의 원본 네 화면" width="2012" height="1082" loading="lazy"><span>원본 화면 크게 보기 ↗</span></a></section>
+
+<section class="closing section-pad"><p class="eyebrow">FROM DISCOVERY TO YOUR NEXT PRODUCT</p><h2>기술이 만드는 가능성을,<br><em>쓰고 싶은 제품으로.</em></h2><p>제품 전략·PO/PM에서 모델·백엔드·운영까지 연결하는 가장들.</p><a class="closing-cta" href="/?inquiry=1" data-inquiry-open>비슷한 프로젝트 이야기하기 <span>↗</span></a><div class="case-notes"><p>제품에서 구현까지<br>제품 기획·UX/UI부터 ML 모델·검색 파이프라인·운영까지</p><p>실제 UI: 팀 공개 포트폴리오 자료<br>구조도·평가 보드: 공개용 재구성 / 실제 성능 수치·학습 세부값 미포함<br>페이지 편집·패션 무드 이미지: 사례 소개용 연출</p></div></section>
+</main>
+<footer class="case-footer"><a href="/">가장들</a><a href="https://apps.apple.com/kr/app/id1546584987" target="_blank" rel="noopener">쇼퍼블 앱 정보 ↗</a><a href="#top">TOP ↑</a></footer>
+<script type="module" src="./case.js"></script><script src="./technical.js" defer></script><script type="module" src="../team-contributions.js"></script>
+</body></html>

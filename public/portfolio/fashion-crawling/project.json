@@ -1,0 +1,13 @@
+{
+  "id": "fashion-crawling",
+  "title": "국내 패션쇼핑몰 크롤링",
+  "subtitle": "쇼핑몰은 제각각. 데이터는 하나로.",
+  "kicker": "FASHION COMMERCE / DATA ENGINEERING",
+  "description": "다수 패션쇼핑몰의 대량·주기적 크롤링과 신규 사이트 등록을 위한 수집 시스템. AWS 기반 페이지 분할 실행, 상품 정보 수집, 오류 피드백을 연결한 설계·개발·운영 사례.",
+  "period": "2020.12.",
+  "role": "아키텍처 설계 · 개발 · 운영",
+  "cover": "/portfolio/fashion-crawling/index.html?cover=1",
+  "detail": "/portfolio/fashion-crawling/index.html",
+  "color": "#0a111d",
+  "accent": "#d9ff76"
+}

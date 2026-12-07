@@ -1,0 +1,18 @@
+{
+  "id": "glossign-migration",
+  "title": "글로싸인 API 전환",
+  "company": "비즈니스온커뮤니케이션",
+  "subtitle": "DJANGO → JAVA / CONTRACT & VERIFICATION",
+  "description": "실제 호출 기반 명세 복원과 API 전환 자동화, 5단계 검증·팀 교육.",
+  "period": "2025.7.",
+  "role": "API 전환 절차 설계·자동화 · 명세 복원 · 검증",
+  "color": "#101610",
+  "accent": "#88d6a0",
+  "cover": "/portfolio/glossign-migration/index.html?cover=1",
+  "detail": "/portfolio/glossign-migration/index.html",
+  "start": "2025-07",
+  "end": "2026-01",
+  "ongoing": false,
+  "contributor": "LEO",
+  "context": "career-project"
+}

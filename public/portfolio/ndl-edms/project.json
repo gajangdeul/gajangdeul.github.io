@@ -1,0 +1,13 @@
+{
+  "id": "ndl-edms",
+  "title": "엔디엘 전자문서관리",
+  "company": "엔디엘",
+  "subtitle": "NDL / ELECTRONIC DOCUMENT MANAGEMENT",
+  "description": "전자문서관리시스템(EDMS) 개발",
+  "period": "2004.1.",
+  "role": "전자문서관리시스템 개발",
+  "cover": "/portfolio/ndl-edms/index.html?cover=1",
+  "detail": "/portfolio/ndl-edms/index.html",
+  "color": "#171b21",
+  "accent": "#87afff"
+}
