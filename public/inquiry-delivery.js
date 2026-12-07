@@ -1,6 +1,6 @@
 // Replace the recipient when the official inbox is ready. Each new inbox
 // needs one FormSubmit activation; the public form contains no private key.
-const recipient='yours012@gmail.com';
+const recipient='gajangdeul@gmail.com';
 export const INQUIRY_DELIVERY=Object.freeze({
   recipient,
   endpoint:`https://formsubmit.co/ajax/${recipient}`,
